@@ -1,9 +1,5 @@
 # Divani Mods — Roles & modifiers
 
-Documentation mirrored from the main repository [README](https://github.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/blob/main/README.md).
-
-Role and modifier icons appear inline on each section heading below (sourced from [`Resources/`](https://github.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/tree/main/Resources) via `raw.githubusercontent.com`).
-
 ## Contents
 
 | **Impostor Roles**    | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
