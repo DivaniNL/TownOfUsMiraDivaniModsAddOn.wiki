@@ -257,7 +257,7 @@ and Survivor vests.
 
 ---
 
-## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/ShuffleButton.png" /> Shuffle
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/ShuffleIcon.png" /> Shuffle
 
 ### **Universal**
 
