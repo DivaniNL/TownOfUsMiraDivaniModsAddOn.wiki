@@ -281,7 +281,8 @@ are excluded from the shuffle; dead bodies can optionally be shuffled too.
 
 ### **Universal**
 
-Someone with the Misvote modifier will always vote random, even when they skipped voting, removing the vote from the original vote target
+Someone with the Misvote modifier will always vote random, even when they skipped voting, removing the vote from the original vote target.
+
 ### Game Options
 
 | Name             | Description                                                       | Type       | Default |
@@ -291,9 +292,7 @@ Someone with the Misvote modifier will always vote random, even when they skippe
 
 ---
 
-## Bear Trap
-
-*No `Resources/*.png` for this modifier in Divani Mods; the in-game icon comes from Town Of Us assets.*
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/BearTrapIcon.png" /> Bear Trap
 
 ### **Crewmate Postmortem**
 
