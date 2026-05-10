@@ -8,13 +8,13 @@ Role and modifier icons appear inline on each section heading below (sourced fro
 
 | **Impostor Roles**    | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
 | --------------------- | --------------------------- | ------------------------------- | -------------------------- |
-| [Deadlock](#deadlock) | [Thief](#thief)             | [Plague Doctor](#plague-doctor) | [Blindspot](#blindspot)    |
-| [Frag](#frag)         | [Portalmaker](#portalmaker) | [Innocent](#innocent)           | [Fragile](#fragile)        |
-| [Silencer](#silencer) |                             | [Opportunist](#opportunist)     | [Ruthless](#ruthless)      |
-|                       |                             |                                 | [Shuffle](#shuffle)        |
-|                       |                             |                                 | [Misvote](#misvote)        |
-|                       |                             |                                 | [Bear Trap](#bear-trap)    |
-|                       |                             |                                 | [Sniper](#sniper)          |
+| [Deadlock](#-deadlock) | [Thief](#-thief)             | [Plague Doctor](#-plague-doctor) | [Blindspot](#-blindspot)    |
+| [Frag](#-frag)         | [Portalmaker](#-portalmaker) | [Innocent](#-innocent)           | [Fragile](#-fragile)        |
+| [Silencer](#-silencer) | [Sentinel](#-sentinel)       | [Opportunist](#-opportunist)     | [Ruthless](#-ruthless)      |
+|                       |                             |                                 | [Shuffle](#-shuffle)        |
+|                       |                             |                                 | [Misvote](#-misvote)        |
+|                       |                             |                                 | [Bear Trap](#-bear-trap)    |
+|                       |                             |                                 | [Sniper](#-sniper)          |
 
 ---
 
@@ -58,6 +58,26 @@ can use them to teleport between the two locations.
 | Portalmaker           | The percentage probability of the Portalmaker appearing | Percentage | 0% |
 | Place Portal Cooldown | The cooldown on the place-portal button                 | Time | 20s     |
 | Use Portal Cooldown   | The cooldown on the use-portal button                   | Time | 10s     |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SentinelIcon.png" /> Sentinel
+
+#### **Crewmate Support**
+
+The Sentinel is a Crewmate that places **beacons** in rooms. When another player
+enters a room with a beacon, the Sentinel sees a short **flash** notification.
+During meetings, optional **chat reports** can list who passed through each
+beacon room (when enabled in options).
+
+#### Game Options
+
+| Name                         | Description                                                | Type       | Default |
+| ---------------------------- | ---------------------------------------------------------- | ---------- | ------- |
+| Sentinel                     | The percentage probability of the Sentinel appearing       | Percentage | 0%      |
+| Max Beacons                  | How many beacons the Sentinel can place per game         | Number     | 3       |
+| Place Beacon Cooldown        | The cooldown on the place-beacon button                    | Time       | 15s     |
+| Show Room Activity In Chat   | Whether meeting chat lists beacon room activity           | Toggle     | False   |
 
 ---
 
