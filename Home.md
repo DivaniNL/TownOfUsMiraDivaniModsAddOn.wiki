@@ -2,19 +2,19 @@
 
 Documentation mirrored from the main repository [README](https://github.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/blob/main/README.md).
 
-Icons load from [`Resources/`](https://github.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/tree/main/Resources) on the default branch (`raw.githubusercontent.com`).
+Role and modifier icons appear inline on each section heading below (sourced from [`Resources/`](https://github.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/tree/main/Resources) via `raw.githubusercontent.com`).
 
 ## Contents
 
-| **Impostor Roles** | **Crewmate Roles** | **Neutral Roles** | **Modifiers** |
-| ------------------ | ------------------ | ------------------- | ------------- |
-| <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/DeadlockIcon.png" /> [Deadlock](#deadlock) | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/ThiefIcon.png" /> [Thief](#thief) | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/PlagueDoctorIcon.png" /> [Plague Doctor](#plague-doctor) | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/BlindspotIcon.png" /> [Blindspot](#blindspot) |
-| <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/FragIcon.png" /> [Frag](#frag) | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/PortalmakerIcon.png" /> [Portalmaker](#portalmaker) | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/InnocentIcon.png" /> [Innocent](#innocent) | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/FragileIcon.png" /> [Fragile](#fragile) |
-| <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SilencerIcon.png" /> [Silencer](#silencer) | | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/OpportunistIcon.png" /> [Opportunist](#opportunist) | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/RuthlessIcon.png" /> [Ruthless](#ruthless) |
-| | | | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/ShuffleButton.png" /> [Shuffle](#shuffle) |
-| | | | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/MisvoteIcon.png" /> [Misvote](#misvote) |
-| | | | [Bear Trap](#bear-trap) |
-| | | | <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SniperIcon.png" /> [Sniper](#sniper) |
+| **Impostor Roles**    | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
+| --------------------- | --------------------------- | ------------------------------- | -------------------------- |
+| [Deadlock](#deadlock) | [Thief](#thief)             | [Plague Doctor](#plague-doctor) | [Blindspot](#blindspot)    |
+| [Frag](#frag)         | [Portalmaker](#portalmaker) | [Innocent](#innocent)           | [Fragile](#fragile)        |
+| [Silencer](#silencer) |                             | [Opportunist](#opportunist)     | [Ruthless](#ruthless)      |
+|                       |                             |                                 | [Shuffle](#shuffle)        |
+|                       |                             |                                 | [Misvote](#misvote)        |
+|                       |                             |                                 | [Bear Trap](#bear-trap)    |
+|                       |                             |                                 | [Sniper](#sniper)          |
 
 ---
 
