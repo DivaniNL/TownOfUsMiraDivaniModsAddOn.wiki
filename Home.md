@@ -4,13 +4,13 @@
 
 | **Impostor Roles**    | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
 | --------------------- | --------------------------- | ------------------------------- | -------------------------- |
-| [Deadlock](#-deadlock) | [Thief](#-thief)             | [Plague Doctor](#-plague-doctor) | [Blindspot](#-blindspot)    |
-| [Frag](#-frag)         | [Portalmaker](#-portalmaker) | [Innocent](#-innocent)           | [Fragile](#-fragile)        |
-| [Silencer](#-silencer) | [Sentinel](#-sentinel)       | [Opportunist](#-opportunist)     | [Ruthless](#-ruthless)      |
-|                       |                             |                                 | [Shuffle](#-shuffle)        |
-|                       |                             |                                 | [Misvote](#-misvote)        |
-|                       |                             |                                 | [Bear Trap](#-bear-trap)    |
-|                       |                             |                                 | [Sniper](#-sniper)          |
+| [Deadlock](#deadlock) | [Thief](#thief)             | [Plague Doctor](#plague-doctor) | [Blindspot](#blindspot)    |
+| [Frag](#frag)         | [Portalmaker](#portalmaker) | [Innocent](#innocent)           | [Fragile](#fragile)        |
+| [Silencer](#silencer) | [Sentinel](#sentinel)       | [Opportunist](#opportunist)     | [Ruthless](#ruthless)      |
+|                       |                             |                                 | [Shuffle](#shuffle)        |
+|                       |                             |                                 | [Misvote](#misvote)        |
+|                       |                             |                                 | [Bear Trap](#bear-trap)    |
+|                       |                             |                                 | [Sniper](#sniper)          |
 
 ---
 
@@ -39,7 +39,7 @@ summary.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/PortalmakerIcon.png" /> Portalmaker
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/PortalmakerIcon.png" />Portalmaker
 
 #### **Crewmate Support**
 
@@ -57,7 +57,7 @@ can use them to teleport between the two locations.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SentinelIcon.png" /> Sentinel
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SentinelIcon.png" />Sentinel
 
 #### **Crewmate Support**
 
@@ -79,7 +79,7 @@ beacon room (when enabled in options).
 
 ## Impostor Roles
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/DeadlockIcon.png" /> Deadlock
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/DeadlockIcon.png" />Deadlock
 
 #### **Impostor Support**
 
@@ -100,7 +100,7 @@ killing.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/FragIcon.png" /> Frag
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/FragIcon.png" />Frag
 
 #### **Impostor Killing**
 
@@ -119,7 +119,7 @@ until it moves again.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SilencerIcon.png" /> Silencer
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SilencerIcon.png" />Silencer
 
 #### **Impostor Killing**
 
@@ -139,7 +139,7 @@ to the configured minimum voting time.
 
 ## Neutral Roles
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/PlagueDoctorIcon.png" /> Plague Doctor
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/PlagueDoctorIcon.png" />Plague Doctor
 
 #### **Neutral Killing**
 
@@ -165,7 +165,7 @@ living player is infected.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/InnocentIcon.png" /> Innocent
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/InnocentIcon.png" />Innocent
 
 #### **Neutral Evil**
 
@@ -183,7 +183,7 @@ Innocent wins.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/OpportunistIcon.png" /> Opportunist
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/OpportunistIcon.png" />Opportunist
 
 #### **Neutral Outlier**
 
@@ -202,7 +202,7 @@ on that target during the meeting counts toward their win goal.
 
 # Modifiers
 
-## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/BlindspotIcon.png" /> Blindspot
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/BlindspotIcon.png" />Blindspot
 
 ### **Crewmate**
 
@@ -218,7 +218,7 @@ to light up when they view cameras. Useful for sneakier information gathering.
 
 ---
 
-## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/FragileIcon.png" /> Fragile
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/FragileIcon.png" />Fragile
 
 ### **Universal**
 
@@ -237,7 +237,7 @@ the death hears a glass&ndash;breaking sound effect.
 
 ---
 
-## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/RuthlessIcon.png" /> Ruthless
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/RuthlessIcon.png" />Ruthless
 
 ### **Impostor**
 
@@ -253,7 +253,7 @@ and Survivor vests.
 
 ---
 
-## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/ShuffleIcon.png" /> Shuffle
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/ShuffleIcon.png" />Shuffle
 
 ### **Universal**
 
@@ -273,7 +273,7 @@ are excluded from the shuffle; dead bodies can optionally be shuffled too.
 
 ---
 
-## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/MisvoteIcon.png" /> Misvote
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/MisvoteIcon.png" />Misvote
 
 ### **Universal**
 
@@ -288,7 +288,7 @@ Someone with the Misvote modifier will always vote random, even when they skippe
 
 ---
 
-## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/BearTrapIcon.png" /> Bear Trap
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/BearTrapIcon.png" />Bear Trap
 
 ### **Crewmate Postmortem**
 
@@ -306,7 +306,7 @@ them near the kill.
 
 ---
 
-## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SniperIcon.png" /> Sniper
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/SniperIcon.png" />Sniper
 
 ### **Neutral Killing**
 
