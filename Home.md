@@ -18,7 +18,7 @@
 
 ## Crewmate Roles
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/ThiefIcon.png" /> Thief
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/ThiefIcon.png" />Thief
 
 #### **Crewmate Power**
 
