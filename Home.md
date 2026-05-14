@@ -2,15 +2,16 @@
 
 ## Contents
 
-| **Impostor Roles**    | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
-| --------------------- | --------------------------- | ------------------------------- | -------------------------- |
-| [Deadlock](#deadlock) | [Thief](#thief)             | [Plague Doctor](#plague-doctor) | [Blindspot](#blindspot)    |
-| [Frag](#frag)         | [Portalmaker](#portalmaker) | [Innocent](#innocent)           | [Fragile](#fragile)        |
-| [Silencer](#silencer) | [Sentinel](#sentinel)       | [Opportunist](#opportunist)     | [Ruthless](#ruthless)      |
-|                       |                             |                                 | [Shuffle](#shuffle)        |
-|                       |                             |                                 | [Misvote](#misvote)        |
-|                       |                             |                                 | [Bear Trap](#bear-trap)    |
-|                       |                             |                                 | [Sniper](#sniper)          |
+| **Impostor Roles**      | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
+| ----------------------- | --------------------------- | ------------------------------- | -------------------------- |
+| [Deadlock](#deadlock)   | [Thief](#thief)             | [Plague Doctor](#plague-doctor) | [Blindspot](#blindspot)    |
+| [Frag](#frag)           | [Portalmaker](#portalmaker) | [Innocent](#innocent)           | [Bloody](#bloody)          |
+| [Silencer](#silencer)   | [Sentinel](#sentinel)       | [Opportunist](#opportunist)     | [Fragile](#fragile)        |
+| [Recruiter](#recruiter) |                             |                                 | [Ruthless](#ruthless)      |
+|                         |                             |                                 | [Shuffle](#shuffle)        |
+|                         |                             |                                 | [Misvote](#misvote)        |
+|                         |                             |                                 | [Bear Trap](#bear-trap)    |
+|                         |                             |                                 | [Sniper](#sniper)          |
 
 ---
 
@@ -137,6 +138,24 @@ to the configured minimum voting time.
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Recruiter.png" />Recruiter
+
+#### **Impostor Support**
+
+The Recruiter is an Impostor who may **convert one non&ndash;Impostor** during the **first meeting only**.
+On each nameplate, tap the crewmate / impostor toggle to mark your recruit; your choice appears as the red Impostor icon, and only one player can be selected at a time.
+When that meeting ends, they become a **vanilla Impostor** (and optionally gain Impostor Assassin behaviour if you enable it in options).
+You cannot recruit yourself, other Impostors, dead or disconnected players, or anyone **Jailed**.
+
+#### Game Options
+
+| Name                             | Description                                                                 | Type   | Default |
+| -------------------------------- | --------------------------------------------------------------------------- | ------ | ------- |
+| Recruiter                        | The percentage probability of the Recruiter appearing                       | Percentage | 0%  |
+| Recruited Impostor Becomes Assassin | If on, the recruit also receives Impostor Assassin (Amnesiac-style); if off, they stay a plain vanilla Impostor | Toggle | False |
+
+---
+
 ## Neutral Roles
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/PlagueDoctor.png" />Plague Doctor
@@ -215,6 +234,34 @@ to light up when they view cameras. Useful for sneakier information gathering.
 | ---------------- | ----------------------------------------------------------------- | ---------- | ------- |
 | Blindspot Amount | How many Blindspot modifiers are assigned each game               | Number     | 1       |
 | Blindspot Chance | Per&ndash;assignment chance (rolled per slot up to Amount)        | Percentage | 50%     |
+
+---
+
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Bloody.png" />Bloody
+
+### **Crewmate**
+
+A Crewmate with **Bloody** leaves a **trail of red footprints** on the map for whoever kills them.
+The trail follows the killer for a configurable duration; spacing can be by **distance walked** or **time**, and each footprint fades on its own schedule. Options also control size, whether prints appear in vent areas, and fade timing.
+
+### Game Options (Crewmate Modifiers group)
+
+| Name           | Description                                                       | Type       | Default |
+| -------------- | ----------------------------------------------------------------- | ---------- | ------- |
+| Bloody Amount  | How many Bloody modifiers are assigned each game                  | Number     | 0       |
+| Bloody Chance  | Per&ndash;assignment chance (rolled per slot up to Amount)     | Percentage | 50%     |
+
+### Game Options (Bloody group, classic role assignment)
+
+| Name                            | Description                                                | Type       | Default |
+| ------------------------------- | ---------------------------------------------------------- | ---------- | ------- |
+| Bloody Footprint Placement      | Whether new prints spawn by distance moved or on a timer   | Enum       | Distance |
+| Bloody Footprint Interval (Distance) | How far the killer must move before the next print (when Distance mode) | Number | 0.5 |
+| Bloody Footprint Interval (Time)    | Seconds between prints (when Time mode)                  | Time       | 4s      |
+| Bloody Footprint Size           | Visual scale of each footprint                             | Multiplier | 4x      |
+| Single Footprint Fade           | How long each footprint stays visible before fading        | Time       | 4s      |
+| Footprint Duration              | How long the killer keeps leaving new prints after the kill | Time      | 4s      |
+| Bloody Footprints While In Vent Area | Whether prints can spawn while the killer is in a vent area | Toggle | False |
 
 ---
 
