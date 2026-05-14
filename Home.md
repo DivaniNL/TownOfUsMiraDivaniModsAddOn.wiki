@@ -321,4 +321,3 @@ distance.
 | Sniper Amount            | How many Sniper modifiers are assigned each game        | Number     | 0       |
 | Sniper Chance            | Per&ndash;assignment chance (rolled per slot up to Amount) | Percentage | 50%     |
 | Kill Distance Multiplier | Multiplier applied to the Sniper holder's kill distance | Multiplier | 1.5x    |
- the two locations.
