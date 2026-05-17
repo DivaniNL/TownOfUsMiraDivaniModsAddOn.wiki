@@ -7,12 +7,12 @@
 
 * **[Impostor](Home#impostor-roles)**
   * [Deadlock](Home#deadlock)
-  * [Frag](Home#frag)
   * [Silencer](Home#silencer)
   * [Recruiter](Home#recruiter)
 
 * **[Neutral](Home#neutral-roles)**
   * [Plague Doctor](Home#plague-doctor)
+  * [Frag](Home#frag)
   * [Innocent](Home#innocent)
   * [Opportunist](Home#opportunist)
 
