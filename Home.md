@@ -5,9 +5,9 @@
 | **Impostor Roles**      | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
 | ----------------------- | --------------------------- | ------------------------------- | -------------------------- |
 | [Deadlock](#deadlock)   | [Thief](#thief)             | [Plague Doctor](#plague-doctor) | [Blindspot](#blindspot)    |
-| [Frag](#frag)           | [Portalmaker](#portalmaker) | [Innocent](#innocent)           | [Bloody](#bloody)          |
-| [Silencer](#silencer)   | [Sentinel](#sentinel)       | [Opportunist](#opportunist)     | [Fragile](#fragile)        |
-| [Recruiter](#recruiter) |                             |                                 | [Ruthless](#ruthless)      |
+| [Silencer](#silencer)   | [Portalmaker](#portalmaker) | [Frag](#frag)                   | [Bloody](#bloody)          |
+| [Recruiter](#recruiter) | [Sentinel](#sentinel)       | [Innocent](#innocent)           | [Fragile](#fragile)        |
+|                         |                             | [Opportunist](#opportunist)     | [Ruthless](#ruthless)      |
 |                         |                             |                                 | [Shuffle](#shuffle)        |
 |                         |                             |                                 | [Misvote](#misvote)        |
 |                         |                             |                                 | [Bear Trap](#bear-trap)    |
@@ -23,20 +23,22 @@
 
 #### **Crewmate Power**
 
-The Thief is a Crewmate that can steal modifiers from other players.
-Use your **Pickpocket** ability on a nearby player to either take one of their
-modifiers, or &mdash; if they have none &mdash; give them a random modifier.
-Stolen modifiers are applied to the Thief and appear in the end&ndash;game
-summary.
+The Thief is a Crewmate that can steal modifiers from other players, including
+**Alliance** modifiers such as **Lover**. Use your **Pickpocket** ability on a
+nearby player to either take one of their modifiers, or &mdash; if they have none
+&mdash; give them a random modifier. Stolen modifiers are applied to the Thief
+and appear in the end&ndash;game summary. Stealing **Lover** re&ndash;links the
+Thief with the victim's partner; the victim is no longer in the pair.
 
 #### Game Options
 
 | Name                  | Description                                                   | Type       | Default |
 | --------------------- | ------------------------------------------------------------- | ---------- | ------- |
-| Thief                 | The percentage probability of the Thief appearing             | Percentage | 0%      |
-| Max Stolen Modifiers  | How many modifiers the Thief can hold at once                 | Number     | 2       |
-| Pickpocket Cooldown   | The cooldown on the Pickpocket ability                        | Time       | 25s     |
-| Pickpocket Range      | The range of the Pickpocket ability                           | Multiplier | 1x      |
+| Thief                              | The percentage probability of the Thief appearing             | Percentage | 0%      |
+| Max Stolen Modifiers               | How many modifiers the Thief can hold at once                 | Number     | 2       |
+| Pickpocket Cooldown                | The cooldown on the Pickpocket ability                        | Time       | 25s     |
+| Pickpocket Range                   | The range of the Pickpocket ability                           | Multiplier | 1x      |
+| Stealing Lover Breaks Their Heart  | When stealing **Lover**, the player who lost it dies heartbroken after the pair is swapped | Toggle | True |
 
 ---
 
@@ -44,9 +46,11 @@ summary.
 
 #### **Crewmate Support**
 
-The Portalmaker is a Crewmate that can place two portals on the map.
-Once both portals are placed, **any player** (including the Portalmaker)
-can use them to teleport between the two locations.
+The Portalmaker is a Crewmate that can place two portals on the map. Press
+**Place Portal** to start a **3&ndash;second** channel; the portal is placed
+where you stood when you clicked (like Sentry cameras). Once both portals are
+placed, **any player** (including the Portalmaker) can use them to teleport
+between the two locations.
 
 #### Game Options
 
@@ -62,10 +66,11 @@ can use them to teleport between the two locations.
 
 #### **Crewmate Support**
 
-The Sentinel is a Crewmate that places **beacons** in rooms. When another player
-enters a room with a beacon, the Sentinel sees a short **flash** notification.
-During meetings, optional **chat reports** can list who passed through each
-beacon room (when enabled in options).
+The Sentinel is a Crewmate that places **beacons** in rooms. Press **Place
+Beacon** to start a **3&ndash;second** channel; the beacon is placed where you
+stood when you clicked. When another player enters a room with a beacon, the
+Sentinel sees a short **flash** notification. During meetings, optional **chat
+reports** can list who passed through each beacon room (when enabled in options).
 
 #### Game Options
 
@@ -101,32 +106,14 @@ killing.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Frag.png" />Frag
-
-#### **Impostor Killing**
-
-The Frag is an Impostor that can start a hot-potato time bomb.
-Use **Give Bomb** on another player to give them the bomb. After a short delay,
-the holder can pass it to another player, but not back to the previous holder
-until it moves again.
-
-#### Game Options
-
-| Name               | Description                                      | Type       | Default |
-| ------------------ | ------------------------------------------------ | ---------- | ------- |
-| Frag               | The percentage probability of the Frag appearing | Percentage | 0%      |
-| Bomb Timer         | How long the bomb timer lasts once it starts     | Time       | 20s     |
-| Give Bomb Cooldown | The cooldown on the Give Bomb ability            | Time       | 25s     |
-
----
-
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Silencer.png" />Silencer
 
 #### **Impostor Killing**
 
 The Silencer is an Impostor whose kills shorten meeting voting time for the
 rest of the game. Each kill cuts more seconds from every future meeting, down
-to the configured minimum voting time.
+to the configured minimum voting time. If enabled, Silencer's timer cuts stop
+after the Silencer dies, so the next meeting uses the normal game voting time.
 
 #### Game Options
 
@@ -135,6 +122,7 @@ to the configured minimum voting time.
 | Silencer             | The percentage probability of the Silencer appearing    | Percentage | 0%      |
 | Seconds Cut Per Kill | How many seconds each kill removes from voting time     | Time       | 15s     |
 | Minimum Voting Time  | The lowest voting time Silencer kills can reduce to     | Time       | 10s     |
+| Normal Voting Time When Dead | Whether meetings return to normal voting time after Silencer dies | Toggle | True |
 
 ---
 
@@ -160,13 +148,16 @@ You cannot recruit yourself, other Impostors, dead or disconnected players, or a
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/PlagueDoctor.png" />Plague Doctor
 
-#### **Neutral Killing**
+#### **Neutral Evil**
 
 The Plague Doctor is a Neutral role that wins by infecting every living
 player. Use the **Infect** ability to directly infect a nearby player, or
 rely on **passive spread**: infected players continuously infect anyone who
 stands near them for long enough. The Plague Doctor wins when every other
-living player is infected.
+living player is infected. Infection progress appears in the task panel, and
+players can be warned when only a few uninfected players remain. If the Plague
+Doctor runs out of direct infections and all infected players are dead, an
+option can turn them into an Amnesiac at the next meeting.
 
 #### Game Options
 
@@ -175,12 +166,34 @@ living player is infected.
 | Plague Doctor           | The percentage probability of the Plague Doctor appearing                | Percentage | 0%      |
 | Infect Cooldown         | The cooldown on the Infect ability                                       | Time       | 25s     |
 | Max Direct Infections   | How many players the Plague Doctor can infect directly with the ability  | Number     | 2       |
-| Infection Distance      | Range for passive infection spread                                       | Multiplier | 1.5x    |
+| Infection Distance      | Range for passive infection spread                                       | Multiplier | 0.6x    |
 | Infection Duration      | Seconds of proximity needed to passively infect someone                  | Time       | 5s      |
 | Post-Meeting Immunity   | Grace period after meetings where passive spread is paused               | Time       | 10s     |
-| Infect Killer On Death  | Whether killing the Plague Doctor also infects the killer                | Toggle     | True    |
-| Can Win While Dead      | Whether the Plague Doctor still wins if they die before all are infected | Toggle     | True    |
 | Can Use Vents           | Whether the Plague Doctor can use vents                                  | Toggle     | False   |
+| Turn into Amnesiac when cannot win | Whether PD becomes Amnesiac at meeting start with no infections and no living infected players | Toggle | True |
+| Can Win While Dead      | Whether the Plague Doctor still wins if they die before all are infected | Toggle     | False   |
+| Infect Killer On Death  | Whether killing the Plague Doctor also infects the killer (shown when Can Win While Dead is on) | Toggle | False |
+| Notify Players When Infection Is Close | Whether all players get a warning near full infection       | Toggle     | True    |
+| Notify When Uninfected Players Left | Uninfected-player threshold for the warning                 | Number     | 3       |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Frag.png" />Frag
+
+#### **Neutral Killing**
+
+The Frag is a Neutral Killing role that can start a hot-potato time bomb.
+Use **Give Bomb** on another player to give them the bomb. After a short delay,
+the holder can pass it to another player, but not back to the previous holder
+until it moves again. Frag wins by outlasting the other killers.
+
+#### Game Options
+
+| Name               | Description                                      | Type       | Default |
+| ------------------ | ------------------------------------------------ | ---------- | ------- |
+| Frag               | The percentage probability of the Frag appearing | Percentage | 0%      |
+| Bomb Timer         | How long the bomb timer lasts once it starts     | Time       | 20s     |
+| Give Bomb Cooldown | The cooldown on the Give Bomb ability            | Time       | 25s     |
 
 ---
 
@@ -244,17 +257,12 @@ to light up when they view cameras. Useful for sneakier information gathering.
 A Crewmate with **Bloody** leaves a **trail of red footprints** on the map for whoever kills them.
 The trail follows the killer for a configurable duration; spacing can be by **distance walked** or **time**, and each footprint fades on its own schedule. Options also control size, whether prints appear in vent areas, and fade timing.
 
-### Game Options (Crewmate Modifiers group)
+### Game Options
 
 | Name           | Description                                                       | Type       | Default |
 | -------------- | ----------------------------------------------------------------- | ---------- | ------- |
 | Bloody Amount  | How many Bloody modifiers are assigned each game                  | Number     | 0       |
 | Bloody Chance  | Per&ndash;assignment chance (rolled per slot up to Amount)     | Percentage | 50%     |
-
-### Game Options (Bloody group, classic role assignment)
-
-| Name                            | Description                                                | Type       | Default |
-| ------------------------------- | ---------------------------------------------------------- | ---------- | ------- |
 | Bloody Footprint Placement      | Whether new prints spawn by distance moved or on a timer   | Enum       | Distance |
 | Bloody Footprint Interval (Distance) | How far the killer must move before the next print (when Distance mode) | Number | 0.5 |
 | Bloody Footprint Interval (Time)    | Seconds between prints (when Time mode)                  | Time       | 4s      |
@@ -289,14 +297,15 @@ the death hears a glass&ndash;breaking sound effect.
 ### **Impostor**
 
 A Ruthless Impostor's kills bypass Medic shields, Guardian Angel protection,
-and Survivor vests.
+Survivor vests, and (when enabled) the **first-death shield**.
 
 ### Game Options
 
-| Name             | Description                                                       | Type       | Default |
-| ---------------- | ----------------------------------------------------------------- | ---------- | ------- |
-| Ruthless Amount  | How many Ruthless modifiers are assigned each game                | Number     | 0       |
-| Ruthless Chance  | Per&ndash;assignment chance (rolled per slot up to Amount)        | Percentage | 50%     |
+| Name                      | Description                                                       | Type       | Default |
+| ------------------------- | ----------------------------------------------------------------- | ---------- | ------- |
+| Ruthless Amount           | How many Ruthless modifiers are assigned each game                | Number     | 0       |
+| Ruthless Chance           | Per&ndash;assignment chance (rolled per slot up to Amount)        | Percentage | 50%     |
+| Bypass First Death Shield | Whether Ruthless kills ignore the first-death shield              | Toggle     | True    |
 
 ---
 
