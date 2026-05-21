@@ -1,14 +1,12 @@
-# Divani Mods — Roles & modifiers
-
 ## Contents
 
 | **Impostor Roles**      | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
 | ----------------------- | --------------------------- | ------------------------------- | -------------------------- |
-| [Deadlock](#deadlock)   | [Thief](#thief)             | [Plague Doctor](#plague-doctor) | [Blindspot](#blindspot)    |
-| [Silencer](#silencer)   | [Portalmaker](#portalmaker) | [Frag](#frag)                   | [Bloody](#bloody)          |
-| [Recruiter](#recruiter) | [Sentinel](#sentinel)       | [Innocent](#innocent)           | [Fragile](#fragile)        |
-|                         |                             | [Opportunist](#opportunist)     | [Ruthless](#ruthless)      |
-|                         |                             |                                 | [Shuffle](#shuffle)        |
+| [Silencer](#silencer)   | [Thief](#thief)             | [Plague Doctor](#plague-doctor) | [Blindspot](#blindspot)    |
+| [Deadlock](#deadlock)   | [Portalmaker](#portalmaker) | [Innocent](#innocent)           | [Bloody](#bloody)          |
+| [Recruiter](#recruiter) | [Sentinel](#sentinel)       | [Demolitionist](#demolitionist) | [Fragile](#fragile)        |
+|                         |                             | [Frag](#frag)                   | [Ruthless](#ruthless)      |
+|                         |                             | [Opportunist](#opportunist)     | [Shuffle](#shuffle)        |
 |                         |                             |                                 | [Misvote](#misvote)        |
 |                         |                             |                                 | [Bear Trap](#bear-trap)    |
 |                         |                             |                                 | [Sniper](#sniper)          |
@@ -37,6 +35,7 @@ Thief with the victim's partner; the victim is no longer in the pair.
 | Thief                              | The percentage probability of the Thief appearing             | Percentage | 0%      |
 | Max Stolen Modifiers               | How many modifiers the Thief can hold at once                 | Number     | 2       |
 | Pickpocket Cooldown                | The cooldown on the Pickpocket ability                        | Time       | 25s     |
+| Pickpocket Duration                | The channel time needed to complete a Pickpocket              | Time       | 3s      |
 | Pickpocket Range                   | The range of the Pickpocket ability                           | Multiplier | 1x      |
 | Stealing Lover Breaks Their Heart  | When stealing **Lover**, the player who lost it dies heartbroken after the pair is swapped | Toggle | True |
 
@@ -57,7 +56,8 @@ between the two locations.
 | Name                  | Description                                             | Type | Default |
 | --------------------- | ------------------------------------------------------- | ---- | ------- |
 | Portalmaker           | The percentage probability of the Portalmaker appearing | Percentage | 0% |
-| Place Portal Cooldown | The cooldown on the place-portal button                 | Time | 20s     |
+| Place Portal Cooldown | The cooldown on the place-portal button                 | Time | 25s     |
+| Place Portal Duration | The channel time needed to place a portal               | Time | 3s      |
 | Use Portal Cooldown   | The cooldown on the use-portal button                   | Time | 10s     |
 
 ---
@@ -79,11 +79,32 @@ reports** can list who passed through each beacon room (when enabled in options)
 | Sentinel                     | The percentage probability of the Sentinel appearing       | Percentage | 0%      |
 | Max Beacons                  | How many beacons the Sentinel can place per game         | Number     | 3       |
 | Place Beacon Cooldown        | The cooldown on the place-beacon button                    | Time       | 15s     |
-| Show Room Activity In Chat   | Whether meeting chat lists beacon room activity           | Toggle     | False   |
+| Place Beacon Duration        | The channel time needed to place a beacon                  | Time       | 3s      |
+| Show Room Activity In Chat   | Whether meeting chat lists beacon room activity           | Toggle     | True    |
 
 ---
 
 ## Impostor Roles
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Silencer.png" />Silencer
+
+#### **Impostor Killing**
+
+The Silencer is an Impostor whose kills shorten meeting voting time for the
+rest of the game. Each kill cuts more seconds from every future meeting, down
+to the configured minimum voting time. If enabled, Silencer's timer cuts stop
+after the Silencer dies, so the next meeting uses the normal game voting time.
+
+#### Game Options
+
+| Name                 | Description                                             | Type       | Default |
+| -------------------- | ------------------------------------------------------- | ---------- | ------- |
+| Silencer             | The percentage probability of the Silencer appearing    | Percentage | 0%      |
+| Seconds Cut Per Kill | How many seconds each kill removes from voting time     | Time       | 15s     |
+| Minimum Voting Time  | The lowest voting time Silencer kills can reduce to     | Time       | 10s     |
+| Normal Voting Time When Dead | Whether meetings return to normal voting time after Silencer dies | Toggle | True |
+
+---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Deadlock.png" />Deadlock
 
@@ -103,26 +124,6 @@ killing.
 | Lockdown Cooldown | The cooldown between lockdowns                      | Time   | 45s     |
 | Initial Charges   | How many lockdown charges the Deadlock starts with  | Number | 1       |
 | Charges Per Kill  | Bonus lockdown charges granted per successful kill  | Number | 1       |
-
----
-
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Silencer.png" />Silencer
-
-#### **Impostor Killing**
-
-The Silencer is an Impostor whose kills shorten meeting voting time for the
-rest of the game. Each kill cuts more seconds from every future meeting, down
-to the configured minimum voting time. If enabled, Silencer's timer cuts stop
-after the Silencer dies, so the next meeting uses the normal game voting time.
-
-#### Game Options
-
-| Name                 | Description                                             | Type       | Default |
-| -------------------- | ------------------------------------------------------- | ---------- | ------- |
-| Silencer             | The percentage probability of the Silencer appearing    | Percentage | 0%      |
-| Seconds Cut Per Kill | How many seconds each kill removes from voting time     | Time       | 15s     |
-| Minimum Voting Time  | The lowest voting time Silencer kills can reduce to     | Time       | 10s     |
-| Normal Voting Time When Dead | Whether meetings return to normal voting time after Silencer dies | Toggle | True |
 
 ---
 
@@ -178,6 +179,55 @@ option can turn them into an Amnesiac at the next meeting.
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Innocent.png" />Innocent
+
+#### **Neutral Evil**
+
+The Innocent is a Neutral role that wins by taunting another player into
+killing them. If the taunted killer is voted out in the next meeting, the
+Innocent wins.
+
+#### Game Options
+
+| Name                     | Description                                           | Type       | Default |
+| ------------------------ | ----------------------------------------------------- | ---------- | ------- |
+| Innocent                 | The percentage probability of the Innocent appearing  | Percentage | 0%      |
+| Taunt Cooldown           | The cooldown on the Taunt ability                     | Time       | 25s     |
+| Can Taunt in First Round | Whether the Innocent can use Taunt before any meeting | Toggle     | False   |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Demolitionist.png" />Demolitionist
+
+#### **Neutral Evil**
+
+The Demolitionist is a Neutral role that wins by planting sabotages. Plant a
+bomb at **admin**, **security**, **vitals**, or **door log**; after a short
+delay it sabotages that console. If the crew **defuses** it in time the plant
+fails &mdash; otherwise it counts toward your win goal. Win by completing the
+required number of sabotages.
+
+The plant/defuse interaction comes in two styles (**Numpad** or **Timed**), and
+the sabotage countdown length is configurable per map.
+
+#### Game Options
+
+| Name                              | Description                                                        | Type       | Default |
+| --------------------------------- | ------------------------------------------------------------------ | ---------- | ------- |
+| Demolitionist                     | The percentage probability of the Demolitionist appearing          | Percentage | 0%      |
+| Successful Sabotages To Win       | How many sabotages must succeed for the Demolitionist to win       | Number     | 2       |
+| Plant Cooldown                    | The cooldown on the Plant ability                                  | Time       | 30s     |
+| Plant To Sabotage Delay           | Delay between planting and the sabotage triggering                 | Time       | 3s      |
+| Sabotage Duration (per map)       | How long the crew has to defuse                                    | Time        | per map |
+| Sabotage Style                    | Plant/defuse interaction style                                     | Numpad / Timed | Numpad |
+| Plant Time                        | Channel time to plant (Timed style only)                           | Time       | 5s      |
+| Defuse Time                       | Channel time to defuse (Timed style only)                          | Time       | 5s      |
+| Demolitionist Can Vent            | Whether the Demolitionist can use vents                            | Toggle     | False   |
+| Disable Exploded Utility For Game | A sabotaged console stays disabled for the rest of the game        | Toggle     | True    |
+| Explosion Kills Active Defusers   | Players defusing when the bomb explodes are killed                 | Toggle     | False   |
+
+---
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Frag.png" />Frag
 
 #### **Neutral Killing**
@@ -194,24 +244,6 @@ until it moves again. Frag wins by outlasting the other killers.
 | Frag               | The percentage probability of the Frag appearing | Percentage | 0%      |
 | Bomb Timer         | How long the bomb timer lasts once it starts     | Time       | 20s     |
 | Give Bomb Cooldown | The cooldown on the Give Bomb ability            | Time       | 25s     |
-
----
-
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Innocent.png" />Innocent
-
-#### **Neutral Evil**
-
-The Innocent is a Neutral role that wins by taunting another player into
-killing them. If the taunted killer is voted out in the next meeting, the
-Innocent wins.
-
-#### Game Options
-
-| Name                     | Description                                           | Type       | Default |
-| ------------------------ | ----------------------------------------------------- | ---------- | ------- |
-| Innocent                 | The percentage probability of the Innocent appearing  | Percentage | 0%      |
-| Taunt Cooldown           | The cooldown on the Taunt ability                     | Time       | 25s     |
-| Can Taunt in First Round | Whether the Innocent can use Taunt before any meeting | Toggle     | False   |
 
 ---
 
@@ -257,12 +289,17 @@ to light up when they view cameras. Useful for sneakier information gathering.
 A Crewmate with **Bloody** leaves a **trail of red footprints** on the map for whoever kills them.
 The trail follows the killer for a configurable duration; spacing can be by **distance walked** or **time**, and each footprint fades on its own schedule. Options also control size, whether prints appear in vent areas, and fade timing.
 
-### Game Options
+### Game Options (Crewmate Modifiers group)
 
 | Name           | Description                                                       | Type       | Default |
 | -------------- | ----------------------------------------------------------------- | ---------- | ------- |
 | Bloody Amount  | How many Bloody modifiers are assigned each game                  | Number     | 0       |
 | Bloody Chance  | Per&ndash;assignment chance (rolled per slot up to Amount)     | Percentage | 50%     |
+
+### Game Options (Bloody group, classic role assignment)
+
+| Name                            | Description                                                | Type       | Default |
+| ------------------------------- | ---------------------------------------------------------- | ---------- | ------- |
 | Bloody Footprint Placement      | Whether new prints spawn by distance moved or on a timer   | Enum       | Distance |
 | Bloody Footprint Interval (Distance) | How far the killer must move before the next print (when Distance mode) | Number | 0.5 |
 | Bloody Footprint Interval (Time)    | Seconds between prints (when Time mode)                  | Time       | 4s      |
