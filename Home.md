@@ -1,4 +1,5 @@
-# Divani Mods — Roles & modifiers
+# Divani Mods - Roles & modifiers
+
 
 ## Contents
 
@@ -25,8 +26,8 @@
 
 The Thief is a Crewmate that can steal modifiers from other players, including
 **Alliance** modifiers such as **Lover**. Use your **Pickpocket** ability on a
-nearby player to either take one of their modifiers, or &mdash; if they have none
-&mdash; give them a random modifier. Stolen modifiers are applied to the Thief
+nearby player to either take one of their modifiers, or, if they have none,
+give them a random modifier. Stolen modifiers are applied to the Thief
 and appear in the end&ndash;game summary. Stealing **Lover** re&ndash;links the
 Thief with the victim's partner; the victim is no longer in the pair.
 
@@ -206,7 +207,7 @@ Innocent wins.
 The Demolitionist is a Neutral role that wins by planting sabotages. Plant a
 bomb at **admin**, **security**, **vitals**, or **door log**; after a short
 delay it sabotages that console. If the crew **defuses** it in time the plant
-fails &mdash; otherwise it counts toward your win goal. Win by completing the
+fails, otherwise it counts toward your win goal. Win by completing the
 required number of sabotages.
 
 The plant/defuse interaction comes in two styles (**Numpad** or **Timed**), and
