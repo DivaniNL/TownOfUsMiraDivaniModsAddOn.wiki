@@ -314,7 +314,7 @@ to light up when they view cameras. Useful for sneakier information gathering.
 A Crewmate with **Bloody** leaves a **trail of red footprints** on the map for whoever kills them.
 The trail follows the killer for a configurable duration; spacing can be by **distance walked** or **time**, and each footprint fades on its own schedule. Options also control size, whether prints appear in vent areas, and fade timing.
 
-### Game Options (Crewmate Modifiers group)
+### Game Options
 
 | Name           | Description                                                       | Type       | Default |
 | -------------- | ----------------------------------------------------------------- | ---------- | ------- |
@@ -360,7 +360,7 @@ Impostor / Neutral). Optional **Show Held Modifiers** lists every modifier the
 Memento holder had under their nameplate in meetings — useful for catching bait,
 but also risky if you were the bait.
 
-### Game Options (Universal Modifiers group)
+### Game Options
 
 | Name           | Description                                                       | Type       | Default |
 | -------------- | ----------------------------------------------------------------- | ---------- | ------- |
