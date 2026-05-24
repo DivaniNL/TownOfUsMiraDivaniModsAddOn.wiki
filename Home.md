@@ -176,7 +176,7 @@ the sabotage countdown length is configurable per map.
 | Plant Cooldown                    | The cooldown on the Plant ability                                  | Time       | 30s     |
 | Plant To Sabotage Delay           | Delay between planting and the sabotage triggering                 | Time       | 3s      |
 | Sabotage Duration (per map)       | How long the crew has to defuse                                    | Time        | per map |
-| Sabotage Style                    | Plant/defuse interaction style                                     | Numpad / Timed | Numpad |
+| Sabotage Style                    | Plant/defuse interaction style                                     | Mode  | Numpad |
 | Plant Time                        | Channel time to plant (Timed style only)                           | Time       | 5s      |
 | Defuse Time                       | Channel time to defuse (Timed style only)                          | Time       | 5s      |
 | Demolitionist Can Vent            | Whether the Demolitionist can use vents                            | Toggle     | False   |
@@ -320,12 +320,7 @@ The trail follows the killer for a configurable duration; spacing can be by **di
 | -------------- | ----------------------------------------------------------------- | ---------- | ------- |
 | Bloody Amount  | How many Bloody modifiers are assigned each game                  | Number     | 0       |
 | Bloody Chance  | Per-assignment chance (rolled per slot up to Amount)     | Percentage | 50%     |
-
-### Game Options (Bloody group, classic role assignment)
-
-| Name                            | Description                                                | Type       | Default |
-| ------------------------------- | ---------------------------------------------------------- | ---------- | ------- |
-| Bloody Footprint Placement      | Whether new prints spawn by distance moved or on a timer   | Enum       | Distance |
+| Bloody Footprint Placement      | Whether new prints spawn by distance moved or on a timer   | Mode | Distance |
 | Bloody Footprint Interval (Distance) | How far the killer must move before the next print (when Distance mode) | Number | 0.5 |
 | Bloody Footprint Interval (Time)    | Seconds between prints (when Time mode)                  | Time       | 4s      |
 | Bloody Footprint Size           | Visual scale of each footprint                             | Multiplier | 4x      |
@@ -371,12 +366,7 @@ but also risky if you were the bait.
 | -------------- | ----------------------------------------------------------------- | ---------- | ------- |
 | Memento Amount | How many Memento modifiers are assigned each game                 | Number     | 0       |
 | Memento Chance | Per-assignment chance (rolled per slot up to Amount)              | Percentage | 50%     |
-
-### Game Options (Memento group)
-
-| Name                 | Description                                                                 | Type       | Default |
-| -------------------- | --------------------------------------------------------------------------- | ---------- | ------- |
-| Reveal Mode          | What living players see in meetings: full role, alignment, or faction       | Enum       | Role    |
+| Reveal Mode          | What living players see in meetings: full role, alignment, or faction       | Mode | Role    |
 | Show Held Modifiers  | Whether the holder's modifier list is shown under their name in meetings    | Toggle     | True    |
 | Reveal If Ejected    | Whether being ejected still triggers the Memento reveal                     | Toggle     | True    |
 
