@@ -180,7 +180,7 @@ the sabotage countdown length is configurable per map.
 | Plant Time                        | Channel time to plant (Timed style only)                           | Time       | 5s      |
 | Defuse Time                       | Channel time to defuse (Timed style only)                          | Time       | 5s      |
 | Demolitionist Can Vent            | Whether the Demolitionist can use vents                            | Toggle     | False   |
-| Disable Exploded Utility For Game | A sabotaged console stays disabled for the rest of the game        | Toggle     | True    |
+| Successful Explosion Disables Utility Console | A sabotaged console stays disabled for the rest of the game        | Toggle     | True    |
 | Explosion Kills Active Defusers   | Players defusing when the bomb explodes are killed                 | Toggle     | False   |
 
 ---
