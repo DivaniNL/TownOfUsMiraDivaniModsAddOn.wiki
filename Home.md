@@ -46,7 +46,7 @@ all Crewmates, or everyone).
 | Place Dome Duration                          | The channel time needed to place a dome                                                    | Time                                              | 3s          |
 | Dome Active Seconds                          | How long each dome stays active after placement                                            | Time                                              | 10s         |
 | Allow Crewmate Kills In Dome                 | Whether Crewmate-aligned killers (Sheriff etc.) can still kill inside a dome               | Toggle                                            | False       |
-| Dome Visible To                              | Who can see the dome on screen                                                             | Mode (Domesmith / NonImpostor / Crewmates / Everyone) | Domesmith |
+| Dome Visible To                              | Who can see the dome on screen                                                             | Mode (Domesmith / Non-Impostor / Crewmates / Everyone) | Domesmith |
 
 ---
 
@@ -189,9 +189,8 @@ after the Silencer dies, so the next meeting uses the normal game voting time.
 The Summoner is an Impostor who can **recruit a dead Crewmate or Neutral** to
 return as the Impostor afterlife **Revenant**. Earn a summon by getting kills
 (threshold configurable). During the next meeting, tap the toggle on a dead
-player's nameplate to mark them; when voting ends they rise as the Revenant,
-spawn at a random vent, and serve the Impostors until caught. Only one
-Revenant can be active at a time — recruit again after it dies.
+player's nameplate to mark them; when voting ends they rise as the Revenant
+Only one Revenant can be active at a time.
 
 #### Game Options
 
@@ -211,13 +210,8 @@ Revenant can be active at a time — recruit again after it dies.
 #### **Impostor Afterlife**
 
 The Revenant is a **summoned ghost role** spawned by the Summoner during a
-meeting. It kills, vents, and has Impostor vision. The Revenant has no
-direct settings — its cooldowns and abilities are configured under the
-Summoner. **Any living non-Impostor can click the Revenant to put it to
-rest**, ending the summon and letting the Summoner recruit again.
-
-The Revenant does not appear in the role-assignment lineup; it can only enter
-play via the Summoner.
+meeting. It kills, vents, and has Impostor vision. Any living non-Impostor can click the Revenant to put it to
+rest, ending the summon and letting the Summoner recruit again.
 
 ---
 
@@ -533,13 +527,7 @@ distance.
 ### **Crewmate**
 
 A Crewmate with **Sprout** can press **Collect** near a dead body to gain
-**one random modifier** that the dead player had — as long as it's a Crew-
-friendly modifier (no Impostor/Neutral/Hider/Seeker mods, no shields, no
-Lover, no visual mods). One-time use; Sprout is removed after the collect.
-If the body has no valid modifier to take, Sprout instead grants a **random
-crew-friendly modifier** from the pool. Either way the source modifier on
-the dead player is destroyed so nothing is duplicated (clean for Crewpostor
-shenanigans).
+**one random modifier** that the dead player had.
 
 ### Game Options
 
