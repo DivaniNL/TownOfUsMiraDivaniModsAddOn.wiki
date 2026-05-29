@@ -3,6 +3,7 @@
 * **[Roles & modifiers](Home)**
 
 * **[Crewmate](Home#crewmate-roles)**
+  * [Domesmith](Home#domesmith)
   * [Portalmaker](Home#portalmaker)
   * [Sentinel](Home#sentinel)
   * [Thief](Home#thief)
@@ -11,6 +12,8 @@
   * [Deadlock](Home#deadlock)
   * [Recruiter](Home#recruiter)
   * [Silencer](Home#silencer)
+  * [Summoner](Home#summoner)
+  * [Revenant](Home#revenant)
 
 * **[Neutral](Home#neutral-roles)**
   * [Demolitionist](Home#demolitionist)
@@ -29,3 +32,4 @@
   * [Ruthless](Home#ruthless)
   * [Shuffle](Home#shuffle)
   * [Sniper](Home#sniper)
+  * [Sprout](Home#sprout)
