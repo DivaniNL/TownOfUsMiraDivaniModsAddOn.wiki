@@ -5,21 +5,50 @@
 
 | **Impostor Roles**      | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**              |
 | ----------------------- | --------------------------- | ------------------------------- | -------------------------- |
-| [Deadlock](#deadlock)   | [Portalmaker](#portalmaker) | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)    |
-| [Recruiter](#recruiter) | [Sentinel](#sentinel)       | [Frag](#frag)                   | [Blindspot](#blindspot)    |
-| [Silencer](#silencer)   | [Thief](#thief)             | [Innocent](#innocent)           | [Bloody](#bloody)          |
-|                         |                             | [Opportunist](#opportunist)     | [Fragile](#fragile)        |
-|                         |                             | [Plague Doctor](#plague-doctor) | [Memento](#memento)        |
+| [Deadlock](#deadlock)   | [Domesmith](#domesmith)     | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)    |
+| [Recruiter](#recruiter) | [Portalmaker](#portalmaker) | [Frag](#frag)                   | [Blindspot](#blindspot)    |
+| [Silencer](#silencer)   | [Sentinel](#sentinel)       | [Innocent](#innocent)           | [Bloody](#bloody)          |
+| [Summoner](#summoner)   | [Thief](#thief)             | [Opportunist](#opportunist)     | [Fragile](#fragile)        |
+| [Revenant](#revenant)   |                             | [Plague Doctor](#plague-doctor) | [Memento](#memento)        |
 |                         |                             |                                 | [Misvote](#misvote)        |
 |                         |                             |                                 | [Ruthless](#ruthless)      |
 |                         |                             |                                 | [Shuffle](#shuffle)        |
 |                         |                             |                                 | [Sniper](#sniper)          |
+|                         |                             |                                 | [Sprout](#sprout)          |
 
 ---
 
 # Roles
 
 ## Crewmate Roles
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Domesmith.png" />Domesmith
+
+#### **Crewmate Protective**
+
+The Domesmith is a Crewmate that drops protective **domes** on the ground. Use
+**Place Dome** to channel and place a dome where you stood when you clicked.
+Players inside a dome are protected from kills (Impostors cannot kill inside
+unless the option allows Crewmate kills). The Domesmith starts with a number
+of charges and can earn extra dome uses by completing tasks. Domes have a
+configurable size, lifetime, and visibility (only Domesmith, non-Impostors,
+all Crewmates, or everyone).
+
+#### Game Options
+
+| Name                                         | Description                                                                                | Type                                              | Default     |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------- | ----------- |
+| Domesmith                                    | The percentage probability of the Domesmith appearing                                      | Percentage                                        | 0%          |
+| Dome Charges                                 | How many domes the Domesmith starts with                                                   | Number                                            | 2           |
+| Tasks Required For Additional Dome Use       | Tasks needed to earn an extra dome use (0 = Off)                                           | Number                                            | 3           |
+| Dome Size                                    | Visual / collision scale of each dome                                                      | Multiplier                                        | 0.25x       |
+| Place Dome Cooldown                          | The cooldown on the place-dome button                                                      | Time                                              | 25s         |
+| Place Dome Duration                          | The channel time needed to place a dome                                                    | Time                                              | 3s          |
+| Dome Active Seconds                          | How long each dome stays active after placement                                            | Time                                              | 10s         |
+| Allow Crewmate Kills In Dome                 | Whether Crewmate-aligned killers (Sheriff etc.) can still kill inside a dome               | Toggle                                            | False       |
+| Dome Visible To                              | Who can see the dome on screen                                                             | Mode (Domesmith / NonImpostor / Crewmates / Everyone) | Domesmith |
+
+---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/PortalMaker.png" />Portalmaker
 
@@ -42,12 +71,13 @@ next meeting ends.
 | Place Portal Duration | The channel time needed to place a portal               | Time | 3s      |
 | Use Portal Cooldown   | The cooldown on the use-portal button                   | Time | 10s     |
 | Enable Portals After First Meeting | When on, portals only become usable after the next meeting ends once both are placed | Toggle | False |
+| Portalmaker Can Teleport To Own Portals | When on, the Portalmaker can teleport to either of their own portals from anywhere on the map (without standing on the other portal) | Toggle | True |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Sentinel.png" />Sentinel
 
-#### **Crewmate Support**
+#### **Crewmate Investigative**
 
 The Sentinel is a Crewmate that places **beacons** in rooms. Press **Place
 Beacon** to start a **3-second** channel; the beacon is placed where you
@@ -152,6 +182,45 @@ after the Silencer dies, so the next meeting uses the normal game voting time.
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Summoner.png" />Summoner
+
+#### **Impostor Power**
+
+The Summoner is an Impostor who can **recruit a dead Crewmate or Neutral** to
+return as the Impostor afterlife **Revenant**. Earn a summon by getting kills
+(threshold configurable). During the next meeting, tap the toggle on a dead
+player's nameplate to mark them; when voting ends they rise as the Revenant,
+spawn at a random vent, and serve the Impostors until caught. Only one
+Revenant can be active at a time — recruit again after it dies.
+
+#### Game Options
+
+| Name                          | Description                                                       | Type       | Default |
+| ----------------------------- | ----------------------------------------------------------------- | ---------- | ------- |
+| Summoner                      | The percentage probability of the Summoner appearing              | Percentage | 0%      |
+| Kills Required For Summon     | Kills the Summoner must score before each summon becomes available | Number    | 3       |
+| Revenant Kill Cooldown        | The Revenant's kill cooldown                                      | Time       | 25s     |
+| Revenant Vent Cooldown        | The Revenant's vent-entry cooldown                                | Time       | 20s     |
+| Revenant Max Vent Time        | How long the Revenant can stay in a vent before being ejected     | Time       | 10s     |
+| Revenant Sees Living Roles    | Whether the Revenant sees living players' roles                   | Toggle     | False   |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Revenant.png" />Revenant
+
+#### **Impostor Afterlife**
+
+The Revenant is a **summoned ghost role** spawned by the Summoner during a
+meeting. It kills, vents, and has Impostor vision. The Revenant has no
+direct settings — its cooldowns and abilities are configured under the
+Summoner. **Any living non-Impostor can click the Revenant to put it to
+rest**, ending the summon and letting the Summoner recruit again.
+
+The Revenant does not appear in the role-assignment lineup; it can only enter
+play via the Summoner.
+
+---
+
 ## Neutral Roles
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Demolitionist.png" />Demolitionist
@@ -176,11 +245,11 @@ the sabotage countdown length is configurable per map.
 | Plant Cooldown                    | The cooldown on the Plant ability                                  | Time       | 30s     |
 | Plant To Sabotage Delay           | Delay between planting and the sabotage triggering                 | Time       | 3s      |
 | Sabotage Duration (per map)       | How long the crew has to defuse                                    | Time        | per map |
-| Sabotage Style                    | Plant/defuse interaction style                                     | Mode  | Numpad |
+| Sabotage Style                    | Plant/defuse interaction style                                     | Numpad / Timed | Numpad |
 | Plant Time                        | Channel time to plant (Timed style only)                           | Time       | 5s      |
 | Defuse Time                       | Channel time to defuse (Timed style only)                          | Time       | 5s      |
 | Demolitionist Can Vent            | Whether the Demolitionist can use vents                            | Toggle     | False   |
-| Successful Explosion Disables Utility Console | A sabotaged console stays disabled for the rest of the game        | Toggle     | True    |
+| Disable Exploded Utility For Game | A sabotaged console stays disabled for the rest of the game        | Toggle     | True    |
 | Explosion Kills Active Defusers   | Players defusing when the bomb explodes are killed                 | Toggle     | False   |
 
 ---
@@ -228,14 +297,15 @@ Innocent wins.
 
 The Opportunist is a Neutral role that wins by collecting votes on the same
 targets they vote for. After the Opportunist votes a player, every other vote
-on that target during the meeting counts toward their win goal.
+on that target during the meeting counts toward their win goal. Use the Wildcard button to count Skip votes once
 
 #### Game Options
 
-| Name                     | Description                                               | Type       | Default |
-| ------------------------ | --------------------------------------------------------- | ---------- | ------- |
-| Opportunist              | The percentage probability of the Opportunist appearing   | Percentage | 0%      |
-| Required Number of Votes | How many collected votes the Opportunist needs to win     | Number     | 10      |
+| Name                          | Description                                                   | Type       | Default |
+| ----------------------------- | ------------------------------------------------------------- | ---------- | ------- |
+| Opportunist                   | The percentage probability of the Opportunist appearing       | Percentage | 0%      |
+| Required Number of Votes      | How many collected votes the Opportunist needs to win         | Number     | 15      |
+| Opportunist can use Wildcard  | Adds a one-time Wildcard meeting button that auto-targets the eventual majority vote | Toggle | True |
 
 ---
 
@@ -314,13 +384,18 @@ to light up when they view cameras. Useful for sneakier information gathering.
 A Crewmate with **Bloody** leaves a **trail of red footprints** on the map for whoever kills them.
 The trail follows the killer for a configurable duration; spacing can be by **distance walked** or **time**, and each footprint fades on its own schedule. Options also control size, whether prints appear in vent areas, and fade timing.
 
-### Game Options
+### Game Options (Crewmate Modifiers group)
 
 | Name           | Description                                                       | Type       | Default |
 | -------------- | ----------------------------------------------------------------- | ---------- | ------- |
 | Bloody Amount  | How many Bloody modifiers are assigned each game                  | Number     | 0       |
 | Bloody Chance  | Per-assignment chance (rolled per slot up to Amount)     | Percentage | 50%     |
-| Bloody Footprint Placement      | Whether new prints spawn by distance moved or on a timer   | Mode | Distance |
+
+### Game Options (Bloody group, classic role assignment)
+
+| Name                            | Description                                                | Type       | Default |
+| ------------------------------- | ---------------------------------------------------------- | ---------- | ------- |
+| Bloody Footprint Placement      | Whether new prints spawn by distance moved or on a timer   | Enum       | Distance |
 | Bloody Footprint Interval (Distance) | How far the killer must move before the next print (when Distance mode) | Number | 0.5 |
 | Bloody Footprint Interval (Time)    | Seconds between prints (when Time mode)                  | Time       | 4s      |
 | Bloody Footprint Size           | Visual scale of each footprint                             | Multiplier | 4x      |
@@ -360,13 +435,18 @@ Impostor / Neutral). Optional **Show Held Modifiers** lists every modifier the
 Memento holder had under their nameplate in meetings — useful for catching bait,
 but also risky if you were the bait.
 
-### Game Options
+### Game Options (Universal Modifiers group)
 
 | Name           | Description                                                       | Type       | Default |
 | -------------- | ----------------------------------------------------------------- | ---------- | ------- |
 | Memento Amount | How many Memento modifiers are assigned each game                 | Number     | 0       |
 | Memento Chance | Per-assignment chance (rolled per slot up to Amount)              | Percentage | 50%     |
-| Reveal Mode          | What living players see in meetings: full role, alignment, or faction       | Mode | Role    |
+
+### Game Options (Memento group)
+
+| Name                 | Description                                                                 | Type       | Default |
+| -------------------- | --------------------------------------------------------------------------- | ---------- | ------- |
+| Reveal Mode          | What living players see in meetings: full role, alignment, or faction       | Enum       | Role    |
 | Show Held Modifiers  | Whether the holder's modifier list is shown under their name in meetings    | Toggle     | True    |
 | Reveal If Ejected    | Whether being ejected still triggers the Memento reveal                     | Toggle     | True    |
 
@@ -378,12 +458,18 @@ but also risky if you were the bait.
 
 Someone with the Misvote modifier will always vote random, even when they skipped voting, removing the vote from the original vote target.
 
-### Game Options
+### Game Options (Universal Modifiers group)
 
 | Name             | Description                                                       | Type       | Default |
 | ---------------- | ----------------------------------------------------------------- | ---------- | ------- |
 | Misvote Amount | How many Misvote modifiers are assigned each game                   | Number     | 1       |
 | Misvote Chance | Per-assignment chance (rolled per slot up to Amount)          | Percentage | 50%     |
+
+### Game Options (Misvote group)
+
+| Name                                | Description                                                                                       | Type   | Default |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------- | ------ | ------- |
+| Misvoted Prosecutor Prosecutes Random | When on, a Prosecutor with Misvote prosecutes a random player instead of their chosen target    | Toggle | True    |
 
 ---
 
@@ -420,7 +506,7 @@ are excluded from the shuffle; dead bodies can optionally be shuffled too.
 | Shuffle Chance      | Per-assignment chance (rolled per slot up to Amount)  | Percentage | 50%     |
 | Shuffle Uses        | How many times a Shuffle holder can press the button        | Number     | 1       |
 | Shuffle Cooldown    | Cooldown between Shuffle button uses                        | Time       | 30s     |
-| Shuffle Dead Bodies | Whether dead bodies also get shuffled                       | Toggle     | False   |
+| Shuffle Dead Bodies | Whether dead bodies also get shuffled                       | Toggle     | True    |
 
 ---
 
@@ -439,3 +525,25 @@ distance.
 | Sniper Amount            | How many Sniper modifiers are assigned each game        | Number     | 0       |
 | Sniper Chance            | Per-assignment chance (rolled per slot up to Amount) | Percentage | 50%     |
 | Kill Distance Multiplier | Multiplier applied to the Sniper holder's kill distance | Multiplier | 1.5x    |
+
+---
+
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Sprout.png" />Sprout
+
+### **Crewmate**
+
+A Crewmate with **Sprout** can press **Collect** near a dead body to gain
+**one random modifier** that the dead player had — as long as it's a Crew-
+friendly modifier (no Impostor/Neutral/Hider/Seeker mods, no shields, no
+Lover, no visual mods). One-time use; Sprout is removed after the collect.
+If the body has no valid modifier to take, Sprout instead grants a **random
+crew-friendly modifier** from the pool. Either way the source modifier on
+the dead player is destroyed so nothing is duplicated (clean for Crewpostor
+shenanigans).
+
+### Game Options
+
+| Name           | Description                                                  | Type       | Default |
+| -------------- | ------------------------------------------------------------ | ---------- | ------- |
+| Sprout Amount  | How many Sprout modifiers are assigned each game             | Number     | 0       |
+| Sprout Chance  | Per-assignment chance (rolled per slot up to Amount)         | Percentage | 50%     |
