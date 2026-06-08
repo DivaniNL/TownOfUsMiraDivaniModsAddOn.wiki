@@ -1,5 +1,3 @@
-<!-- Copy to GitHub wiki as **_Sidebar.md** in the wiki repo. -->
-
 * **[Roles & modifiers](Home)**
 
 * **[Crewmate](Home#crewmate-roles)**
@@ -9,11 +7,14 @@
   * [Thief](Home#thief)
 
 * **[Impostor](Home#impostor-roles)**
+  * [Cunctator](Home#cunctator)
   * [Deadlock](Home#deadlock)
+  * [Mosquito](Home#mosquito)
+  * [Obfuscator](Home#obfuscator)
   * [Recruiter](Home#recruiter)
+  * [Revenant](Home#revenant)
   * [Silencer](Home#silencer)
   * [Summoner](Home#summoner)
-  * [Revenant](Home#revenant)
 
 * **[Neutral](Home#neutral-roles)**
   * [Demolitionist](Home#demolitionist)
@@ -27,9 +28,12 @@
   * [Blindspot](Home#blindspot)
   * [Bloody](Home#bloody)
   * [Fragile](Home#fragile)
+  * [Incompetent](Home#incompetent)
   * [Memento](Home#memento)
   * [Misvote](Home#misvote)
   * [Ruthless](Home#ruthless)
   * [Shuffle](Home#shuffle)
+  * [Skilled](Home#skilled)
   * [Sniper](Home#sniper)
   * [Sprout](Home#sprout)
+  * [Strong](Home#strong)
