@@ -126,10 +126,8 @@ Thief with the victim's partner; the victim is no longer in the pair.
 
 #### **Impostor Concealing**
 
-The Cunctator is an Impostor whose kills leave **delayed bodies**. When the
-Cunctator kills, the victim's body does not appear immediately — it only spawns
-after a configurable delay, giving the Cunctator time to walk away before the
-body can be found or reported.
+The Cunctator is an Impostor whose kills leave **delayed bodies** that spawn
+after a configurable delay.
 
 #### Game Options
 
@@ -164,11 +162,7 @@ killing.
 #### **Impostor Power**
 
 The Mosquito is an Impostor who kills at range by **launching a mosquito** that
-flies to a target and stings it to death. Targeting works in one of two modes:
-**Furthest** automatically sends the mosquito at the farthest valid player, or
-**Selection Tablet** lets the Mosquito pick the target. The ability is
-charge-based and can earn more charges per kill. **Aimbot Mode** makes the
-mosquito home directly onto the chosen target.
+flies to a target and stings it to death.
 
 #### Game Options
 
@@ -186,11 +180,8 @@ mosquito home directly onto the chosen target.
 
 #### **Impostor Power**
 
-The Obfuscator is an Impostor who can **swap votes between two Unsuspecting
-Crewmates** during meetings. Tap the toggle on two nameplates to mark the swap
-pair; when voting ends, their votes are exchanged. The ability is charge-based
-(starts with a configurable number of charges and can earn more per kill), and
-it always resolves **after** a regular Swapper.
+The Obfuscator is an Impostor who can **swap votes between two players during meetings.
+Always comes after regular Swapper
 
 #### Game Options
 
