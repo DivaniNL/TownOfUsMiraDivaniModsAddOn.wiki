@@ -174,11 +174,11 @@ mosquito home directly onto the chosen target.
 
 | Name             | Description                                                      | Type       | Default  |
 | ---------------- | ---------------------------------------------------------------- | ---------- | -------- |
-| Target Selection | How the mosquito picks who to sting                              | Furthest / Selection Tablet | Furthest |
+| Target Selection | How the mosquito picks who to sting                              | Furthest / Selection Tablet | Selection Tablet |
 | Sting Cooldown   | The cooldown on the sting ability                                | Time       | 25s      |
 | Initial Charges  | How many stings the Mosquito starts with                         | Number     | 1        |
 | Charges Per Kill | Bonus sting charges granted per successful kill                  | Number     | 1        |
-| Aimbot Mode      | When on, the mosquito homes directly onto the chosen target      | Toggle     | False    |
+| Aimbot Mode      | When on, the mosquito homes directly onto the chosen target      | Toggle     | True|
 
 ---
 
