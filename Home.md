@@ -450,9 +450,7 @@ the death hears a glass-breaking sound effect.
 
 ### **Crewmate Passive**
 
-A Crewmate with **Incompetent** cannot fix sabotages. Sabotage consoles won't
-light up or respond for them, so they have to rely on other crewmates to undo
-reactor, oxygen, lights, and comms.
+A Crewmate with **Incompetent** cannot fix sabotages.
 
 ---
 
@@ -528,9 +526,7 @@ are excluded from the shuffle; dead bodies can optionally be shuffled too.
 
 ### **Crewmate Utility**
 
-A Crewmate with **Skilled** can fix **two-part sabotages on their own** — both
-sides of reactor and oxygen can be cleared single-handed without needing a
-second player.
+A Crewmate with **Skilled** can fix two-part sabotages on their own.
 
 ---
 
@@ -569,6 +565,4 @@ shenanigans).
 
 ### **Crewmate Passive**
 
-A Crewmate with **Strong** **cannot be guessed** in meetings — Guesser-style
-roles that try to guess their role will fail, making Strong a safe identity
-to bait with.
+A Crewmate with **Strong** **cannot be guessed** in meetings.
