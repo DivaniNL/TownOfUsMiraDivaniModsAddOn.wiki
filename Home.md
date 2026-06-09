@@ -159,7 +159,7 @@ killing.
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Mosquito.png" />Mosquito
 
-#### **Impostor Power**
+#### **Impostor Killing**
 
 The Mosquito is an Impostor who kills at range by **launching a mosquito** that
 flies to a target and stings it to death.
