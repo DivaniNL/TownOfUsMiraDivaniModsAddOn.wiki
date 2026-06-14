@@ -5,14 +5,15 @@
 
 | **Impostor Roles**        | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**                |
 | ------------------------- | --------------------------- | ------------------------------- | ---------------------------- |
-| [Cunctator](#cunctator)   | [Domesmith](#domesmith)     | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
-| [Deadlock](#deadlock)     | [Portalmaker](#portalmaker) | [Frag](#frag)                   | [Blindspot](#blindspot)      |
-| [Mosquito](#mosquito)     | [Sentinel](#sentinel)       | [Innocent](#innocent)           | [Bloody](#bloody)            |
-| [Obfuscator](#obfuscator) | [Thief](#thief)             | [Opportunist](#opportunist)     | [Fragile](#fragile)          |
-| [Recruiter](#recruiter)   |                             | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent)  |
-| [Revenant](#revenant)     |                             |                                 | [Memento](#memento)          |
-| [Silencer](#silencer)     |                             |                                 | [Misvote](#misvote)          |
-| [Summoner](#summoner)     |                             |                                 | [Ruthless](#ruthless)        |
+| [Cunctator](#cunctator)   | [Domesmith](#domesmith)     | [Demolitionist](#demolitionist) | [Armored](#armored)          |
+| [Deadlock](#deadlock)     | [Portalmaker](#portalmaker) | [Duelist](#duelist)             | [Bear Trap](#bear-trap)      |
+| [Mosquito](#mosquito)     | [Sentinel](#sentinel)       | [Frag](#frag)                   | [Blindspot](#blindspot)      |
+| [Obfuscator](#obfuscator) | [Thief](#thief)             | [Innocent](#innocent)           | [Bloody](#bloody)            |
+| [Recruiter](#recruiter)   |                             | [Opportunist](#opportunist)     | [Fragile](#fragile)          |
+| [Revenant](#revenant)     |                             | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent)  |
+| [Silencer](#silencer)     |                             |                                 | [Memento](#memento)          |
+| [Summoner](#summoner)     |                             |                                 | [Misvote](#misvote)          |
+|                           |                             |                                 | [Ruthless](#ruthless)        |
 |                           |                             |                                 | [Shuffle](#shuffle)          |
 |                           |                             |                                 | [Skilled](#skilled)          |
 |                           |                             |                                 | [Sniper](#sniper)            |
@@ -70,7 +71,6 @@ next meeting ends.
 | --------------------- | ------------------------------------------------------- | ---- | ------- |
 | Place Portal Cooldown | The cooldown on the place-portal button                 | Time | 25s     |
 | Place Portal Duration | The channel time needed to place a portal               | Time | 3s      |
-| Use Portal Cooldown   | The cooldown on the use-portal button                   | Time | 10s     |
 | Enable Portals After First Meeting | When on, portals only become usable after the next meeting ends once both are placed | Toggle | False |
 | Portalmaker Can Teleport To Own Portals | When on, the Portalmaker can teleport to either of their own portals from anywhere on the map (without standing on the other portal) | Toggle | True |
 
@@ -106,7 +106,8 @@ The Thief is a Crewmate that can steal modifiers from other players, including
 nearby player to either take one of their modifiers, or, if they have none,
 give them a random modifier. Stolen modifiers are applied to the Thief
 and appear in the end-game summary. Stealing **Lover** re-links the
-Thief with the victim's partner; the victim is no longer in the pair.
+Thief with the victim's partner; the victim is no longer in the pair. The Thief
+only ever interacts with Town of Us and Divani Mods modifiers.
 
 #### Game Options
 
@@ -126,8 +127,10 @@ Thief with the victim's partner; the victim is no longer in the pair.
 
 #### **Impostor Concealing**
 
-The Cunctator is an Impostor whose kills leave **delayed bodies** that spawn
-after a configurable delay.
+The Cunctator is an Impostor whose kills leave **delayed bodies**. When the
+Cunctator kills, the victim's body does not appear immediately — it only spawns
+after a configurable delay, giving the Cunctator time to walk away before the
+body can be found or reported.
 
 #### Game Options
 
@@ -159,20 +162,24 @@ killing.
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Mosquito.png" />Mosquito
 
-#### **Impostor Killing**
+#### **Impostor Power**
 
 The Mosquito is an Impostor who kills at range by **launching a mosquito** that
-flies to a target and stings it to death.
+flies to a target and stings it to death. Targeting works in one of two modes:
+**Furthest** automatically sends the mosquito at the farthest valid player, or
+**Selection Tablet** lets the Mosquito pick the target. The ability is
+charge-based and can earn more charges per kill. **Aimbot Mode** makes the
+mosquito home directly onto the chosen target.
 
 #### Game Options
 
 | Name             | Description                                                      | Type       | Default  |
 | ---------------- | ---------------------------------------------------------------- | ---------- | -------- |
-| Target Selection | How the mosquito picks who to sting                              | Furthest / Selection Tablet | Selection Tablet |
+| Target Selection | How the mosquito picks who to sting                              | Furthest / Selection Tablet | Furthest |
 | Sting Cooldown   | The cooldown on the sting ability                                | Time       | 25s      |
 | Initial Charges  | How many stings the Mosquito starts with                         | Number     | 1        |
 | Charges Per Kill | Bonus sting charges granted per successful kill                  | Number     | 1        |
-| Aimbot Mode      | When on, the mosquito homes directly onto the chosen target      | Toggle     | True|
+| Aimbot Mode      | When on, the mosquito homes directly onto the chosen target      | Toggle     | False    |
 
 ---
 
@@ -180,8 +187,11 @@ flies to a target and stings it to death.
 
 #### **Impostor Power**
 
-The Obfuscator is an Impostor who can **swap votes between two players during meetings.
-Always comes after regular Swapper
+The Obfuscator is an Impostor who can **swap votes between two Unsuspecting
+Crewmates** during meetings. Tap the toggle on two nameplates to mark the swap
+pair; when voting ends, their votes are exchanged. The ability is charge-based
+(starts with a configurable number of charges and can earn more per kill), and
+it always resolves **after** a regular Swapper.
 
 #### Game Options
 
@@ -200,6 +210,7 @@ The Recruiter is an Impostor who may **convert one non-Impostor** during the **f
 On each nameplate, tap the crewmate / impostor toggle to mark your recruit; your choice appears as the red Impostor icon, and only one player can be selected at a time.
 When that meeting ends, they become a **vanilla Impostor** (and optionally gain Impostor Assassin behaviour if you enable it in options).
 You cannot recruit yourself, other Impostors, dead or disconnected players, or anyone **Jailed**.
+The Recruiter takes up one of the Impostor role slots.
 
 #### Game Options
 
@@ -254,6 +265,10 @@ player's nameplate to mark them; when voting ends they rise as the Revenant,
 spawn at a random vent, and serve the Impostors until caught. Only one
 Revenant can be active at a time — recruit again after it dies.
 
+A summoned Revenant does not count toward the **final-4** Impostor win check:
+the Revenant cannot win the game on its own, so the Impostors still need to
+reach the normal kill threshold with their living members.
+
 #### Game Options
 
 | Name                          | Description                                                       | Type       | Default |
@@ -298,6 +313,25 @@ the sabotage countdown length is configurable per map.
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Duellist.png" />Duelist
+
+#### **Neutral Outlier**
+
+Challenge a shipmate to a duel! You are anonymous to the challenger and are seperated from the other shipmates
+Both you and the challenger get teleported to the closest two rooms and then you have to fight it out. If you win a set amount of duels you win alone or leave in victory. But watch out. You also have a limited amnount of lives. If you lost your last life, you die (and pray for an altruist)
+
+#### Game Options
+
+| Name                     | Description                                            | Type       | Default |
+| ------------------------ | ----------------------------------------------------- | ---------- | ------- |
+| Duel Cooldown            | The cooldown on the Duel ability                       | Time       | 40s     |
+| Duel Speed Boost         | Speed multiplier applied to both players during a duel | Multiplier | 1.10x   |
+| Duels Needed To Win      | How many duels the Duelist must win to claim victory   | Number     | 4       |
+| Duels Lost Before Dying  | How many duel losses kill the Duelist                  | Number     | 2       |
+| When Victorious          | Whether the Duelist wins alone or leaves in victory    | Win Alone / Leave In Victory | Win Alone |
+
+---
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Frag.png" />Frag
 
 #### **Neutral Killing**
@@ -313,6 +347,8 @@ until it moves again. Frag wins by outlasting the other killers.
 | ------------------ | ------------------------------------------------ | ---------- | ------- |
 | Bomb Timer         | How long the bomb timer lasts once it starts     | Time       | 20s     |
 | Give Bomb Cooldown | The cooldown on the Give Bomb ability            | Time       | 25s     |
+| Frag Can Vent      | Whether the Frag can use vents                   | Toggle     | False   |
+
 
 ---
 
@@ -383,6 +419,20 @@ option can turn them into an Amnesiac at the next meeting.
 
 # Modifiers
 
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Armored.png" />Armored
+
+### **Universal**
+
+You are protected from a set amount of attacks. Your tally of protections amount will update after a meeting, if you haven't already died at that point.
+
+### Game Options
+
+| Name               | Description                                  | Type   | Default |
+| ------------------ | -------------------------------------------- | ------ | ------- |
+| Attacks to Survive | How many attacks the Armored player survives | Number | 1       |
+
+---
+
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Beartrap.png" />Bear Trap
 
 ### **Crewmate Postmortem**
@@ -401,7 +451,7 @@ them near the kill.
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Blindspot.png" />Blindspot
 
-### **Crewmate Utility**
+### **Crewmate**
 
 A Crewmate with the Blindspot modifier does not cause the red camera indicator
 to light up when they view cameras. Useful for sneakier information gathering.
@@ -410,12 +460,12 @@ to light up when they view cameras. Useful for sneakier information gathering.
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Bloody.png" />Bloody
 
-### **Crewmate Postmortem**
+### **Crewmate**
 
 A Crewmate with **Bloody** leaves a **trail of red footprints** on the map for whoever kills them.
 The trail follows the killer for a configurable duration; spacing can be by **distance walked** or **time**, and each footprint fades on its own schedule. Options also control size, whether prints appear in vent areas, and fade timing.
 
-### Game Options (Bloody group, classic role assignment)
+### Game Options
 
 | Name                            | Description                                                | Type       | Default |
 | ------------------------------- | ---------------------------------------------------------- | ---------- | ------- |
@@ -431,7 +481,7 @@ The trail follows the killer for a configurable duration; spacing can be by **di
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Fragile.png" />Fragile
 
-### **Universal Passive**
+### **Universal**
 
 A Fragile player has a chance to break (die instantly) if any other player
 interacts with them. The *Chance to Break* option controls how often an
@@ -448,9 +498,11 @@ the death hears a glass-breaking sound effect.
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Incompetent.png" />Incompetent
 
-### **Crewmate Passive**
+### **Crewmate**
 
-A Crewmate with **Incompetent** cannot fix sabotages.
+A Crewmate with **Incompetent** cannot fix sabotages. Sabotage consoles won't
+light up or respond for them, so they have to rely on other crewmates to undo
+reactor, oxygen, lights, and comms.
 
 ---
 
@@ -465,7 +517,7 @@ Impostor / Neutral). Optional **Show Held Modifiers** lists every modifier the
 Memento holder had under their nameplate in meetings — useful for catching bait,
 but also risky if you were the bait.
 
-### Game Options (Memento group)
+### Game Options
 
 | Name                 | Description                                                                 | Type       | Default |
 | -------------------- | --------------------------------------------------------------------------- | ---------- | ------- |
@@ -477,11 +529,11 @@ but also risky if you were the bait.
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Misvote.png" />Misvote
 
-### **Universal Passive**
+### **Universal**
 
 Someone with the Misvote modifier will always vote random, even when they skipped voting, removing the vote from the original vote target.
 
-### Game Options (Misvote group)
+### Game Options
 
 | Name                                | Description                                                                                       | Type   | Default |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------- | ------ | ------- |
@@ -491,7 +543,7 @@ Someone with the Misvote modifier will always vote random, even when they skippe
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Ruthless.png" />Ruthless
 
-### **Impostor Passive**
+### **Impostor**
 
 A Ruthless Impostor's kills bypass Medic shields, Guardian Angel protection,
 Survivor vests, and (when enabled) the **first-death shield**.
@@ -506,7 +558,7 @@ Survivor vests, and (when enabled) the **first-death shield**.
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Shuffle.png" />Shuffle
 
-### **Universal Utility**
+### **Universal**
 
 A Shuffle player can press a button to **teleport every living player to a
 random other player's position**. Great for chaos and escape plays. Ghosts
@@ -524,19 +576,21 @@ are excluded from the shuffle; dead bodies can optionally be shuffled too.
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Skilled.png" />Skilled
 
-### **Crewmate Utility**
+### **Crewmate**
 
-A Crewmate with **Skilled** can fix two-part sabotages on their own.
+A Crewmate with **Skilled** can fix **two-part sabotages on their own** — both
+sides of reactor and oxygen can be cleared single-handed without needing a
+second player.
 
 ---
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Sniper.png" />Sniper
 
-### **Neutral Passive**
+### **Neutral Killing**
 
 A Neutral Killing player with Sniper kills from farther away without
 teleporting to the target. Their kill range is multiplied up to long kill
-distance.
+distance. (Does not apply to Serial Killer.)
 
 ### Game Options
 
@@ -548,7 +602,7 @@ distance.
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Sprout.png" />Sprout
 
-### **Crewmate Utility**
+### **Crewmate**
 
 A Crewmate with **Sprout** can press **Collect** near a dead body to gain
 **one random modifier** that the dead player had — as long as it's a Crew-
@@ -557,12 +611,14 @@ Lover, no visual mods). One-time use; Sprout is removed after the collect.
 If the body has no valid modifier to take, Sprout instead grants a **random
 crew-friendly modifier** from the pool. Either way the source modifier on
 the dead player is destroyed so nothing is duplicated (clean for Crewpostor
-shenanigans).
+shenanigans). Sprout only handles Town of Us and Divani Mods modifiers.
 
 ---
 
 ## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Strong.png" />Strong
 
-### **Crewmate Passive**
+### **Crewmate**
 
-A Crewmate with **Strong** **cannot be guessed** in meetings.
+A Crewmate with **Strong** **cannot be guessed** in meetings — Guesser-style
+roles that try to guess their role will fail, making Strong a safe identity
+to bait with.
