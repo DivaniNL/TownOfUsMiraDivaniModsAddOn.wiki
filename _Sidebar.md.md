@@ -18,12 +18,14 @@
 
 * **[Neutral](Home#neutral-roles)**
   * [Demolitionist](Home#demolitionist)
+  * [Duelist](Home#duelist)
   * [Frag](Home#frag)
   * [Innocent](Home#innocent)
   * [Opportunist](Home#opportunist)
   * [Plague Doctor](Home#plague-doctor)
 
 * **[Modifiers](Home#modifiers)**
+  * [Armored](Home#armored)
   * [Bear Trap](Home#bear-trap)
   * [Blindspot](Home#blindspot)
   * [Bloody](Home#bloody)
