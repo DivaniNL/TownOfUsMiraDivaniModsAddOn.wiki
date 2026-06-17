@@ -114,6 +114,7 @@ and Concealing impostors and the Glitch cannot use their buttons.
 | Vengeful Soul Visible To      | Who can see the Vengeful Soul                                          | Mode (All / Evil / Killer)    | All     |
 | Only Turn Into Vengeful Soul Once | Whether the Retributionist gets the revenge chance only on the first death | Toggle               | True    |
 | Revenge Breaks Through Shields | Whether the revenge kill bypasses shields                            | Toggle                        | False   |
+| Revenge Triggers On Crewmate Kill | Whether revenge still triggers when a Crewmate-aligned killer (Sheriff, Veteran, etc.) is the one who kills the Retributionist | Toggle | False   |
 
 ---
 
