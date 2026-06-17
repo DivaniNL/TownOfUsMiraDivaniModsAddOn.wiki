@@ -5,12 +5,12 @@
 
 | **Impostor Roles**        | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**                |
 | ------------------------- | --------------------------- | ------------------------------- | ---------------------------- |
-| [Cunctator](#cunctator)   | [Domesmith](#domesmith)     | [Demolitionist](#demolitionist) | [Armored](#armored)          |
-| [Deadlock](#deadlock)     | [Portalmaker](#portalmaker) | [Duelist](#duelist)             | [Bear Trap](#bear-trap)      |
-| [Mosquito](#mosquito)     | [Sentinel](#sentinel)       | [Frag](#frag)                   | [Blindspot](#blindspot)      |
-| [Obfuscator](#obfuscator) | [Thief](#thief)             | [Innocent](#innocent)           | [Bloody](#bloody)            |
-| [Recruiter](#recruiter)   |                             | [Opportunist](#opportunist)     | [Fragile](#fragile)          |
-| [Revenant](#revenant)     |                             | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent)  |
+| [Cunctator](#cunctator)   | [Clockstopper](#clockstopper)     | [Demolitionist](#demolitionist) | [Armored](#armored)          |
+| [Deadlock](#deadlock)     | [Domesmith](#domesmith)     | [Duelist](#duelist)             | [Bear Trap](#bear-trap)      |
+| [Mosquito](#mosquito)     | [Portalmaker](#portalmaker)       | [Frag](#frag)                   | [Blindspot](#blindspot)      |
+| [Obfuscator](#obfuscator) | [Retributionist](#retributionist) | [Innocent](#innocent)           | [Bloody](#bloody)            |
+| [Recruiter](#recruiter)   | [Sentinel](#sentinel)             | [Opportunist](#opportunist)     | [Fragile](#fragile)          |
+| [Revenant](#revenant)     | [Thief](#thief)                   | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent)  |
 | [Silencer](#silencer)     |                             |                                 | [Memento](#memento)          |
 | [Summoner](#summoner)     |                             |                                 | [Misvote](#misvote)          |
 |                           |                             |                                 | [Ruthless](#ruthless)        |
@@ -19,12 +19,32 @@
 |                           |                             |                                 | [Sniper](#sniper)            |
 |                           |                             |                                 | [Sprout](#sprout)            |
 |                           |                             |                                 | [Strong](#strong)            |
+|                           |                             |                                 | [UAV](#uav)                  |
 
 ---
 
 # Roles
 
 ## Crewmate Roles
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Clockstopper.png" />Clockstopper
+
+#### **Crewmate Support**
+
+Finish a set amount of tasks to reset kill- and ability-button cooldowns of
+Impostors and a configured set of Neutral roles.
+
+#### Game Options
+
+| Name                              | Description                                                       | Type   | Default |
+| --------------------------------- | ----------------------------------------------------------------- | ------ | ------- |
+| Tasks Per Cooldown Reset          | Tasks the Clockstopper must finish to trigger a cooldown reset    | Number | 2       |
+| Resets Neutral Benign Cooldowns   | Whether the reset also affects Neutral Benign roles              | Toggle | False   |
+| Resets Neutral Evil Cooldowns     | Whether the reset also affects Neutral Evil roles               | Toggle | True    |
+| Resets Neutral Killing Cooldowns  | Whether the reset also affects Neutral Killing roles            | Toggle | True    |
+| Resets Neutral Outlier Cooldowns  | Whether the reset also affects Neutral Outlier roles           | Toggle | True    |
+
+---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Domesmith.png" />Domesmith
 
@@ -73,6 +93,27 @@ next meeting ends.
 | Place Portal Duration | The channel time needed to place a portal               | Time | 3s      |
 | Enable Portals After First Meeting | When on, portals only become usable after the next meeting ends once both are placed | Toggle | False |
 | Portalmaker Can Teleport To Own Portals | When on, the Portalmaker can teleport to either of their own portals from anywhere on the map (without standing on the other portal) | Toggle | True |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Retributionist.png" />Retributionist
+
+#### **Crewmate Killing**
+
+When you get killed, you spawn on a random vent as the **Vengeful Soul** and get
+a limited time to find and kill your killer. If you succeed, you get to live
+again. If you fail, you become a normal ghost. Your killer cannot vent or report,
+and Concealing impostors and the Glitch cannot use their buttons.
+
+#### Game Options
+
+| Name                          | Description                                                            | Type                          | Default |
+| ----------------------------- | ---------------------------------------------------------------------- | ----------------------------- | ------- |
+| Revenge Timer (per map)       | Time the Vengeful Soul has to find and kill its killer (set per map: Skeld 30s, MIRA HQ 45s, Polus/Fungle 60s, Airship 90s) | Time | 30s     |
+| Vengeful Soul Speed           | Speed multiplier applied to the Vengeful Soul                          | Multiplier                    | 1.05x   |
+| Vengeful Soul Visible To      | Who can see the Vengeful Soul                                          | Mode (All / Evil / Killer)    | All     |
+| Only Turn Into Vengeful Soul Once | Whether the Retributionist gets the revenge chance only on the first death | Toggle               | True    |
+| Revenge Breaks Through Shields | Whether the revenge kill bypasses shields                            | Toggle                        | False   |
 
 ---
 
@@ -329,6 +370,7 @@ Both you and the challenger get teleported to the closest two rooms and then you
 | Duels Needed To Win      | How many duels the Duelist must win to claim victory   | Number     | 4       |
 | Duels Lost Before Dying  | How many duel losses kill the Duelist                  | Number     | 2       |
 | When Victorious          | Whether the Duelist wins alone or leaves in victory    | Win Alone / Leave In Victory | Win Alone |
+| Duelers Spawn            | Where both players spawn when a duel starts: Close (default), Far (two fixed far-apart points per map) or Random | Close / Far / Random | Close |
 
 ---
 
@@ -622,3 +664,26 @@ shenanigans). Sprout only handles Town of Us and Divani Mods modifiers.
 A Crewmate with **Strong** **cannot be guessed** in meetings — Guesser-style
 roles that try to guess their role will fail, making Strong a safe identity
 to bait with.
+
+---
+
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/UAV.png" />UAV
+
+### **Universal Utility**
+
+Call in a UAV: while active, open the map to see everyone walking around. If
+configured, teammates can see this effect too. Enemy teams are alerted about an
+active enemy UAV.
+
+### Game Options
+
+| Name                    | Description                                                       | Type                          | Default  |
+| ----------------------- | ----------------------------------------------------------------- | ----------------------------- | -------- |
+| UAV Uses                | How many times the holder can call in a UAV                       | Number                        | 1        |
+| UAV Duration            | How long a UAV stays active once called                           | Time                          | 30s      |
+| UAV Cooldown            | The cooldown on the UAV ability                                   | Time                          | 30s      |
+| UAV Shows Player Colors | Whether the map shows player colors instead of blank dots         | Toggle                        | False    |
+| Notify Players of UAV   | Whether enemy teams are alerted about an active enemy UAV         | Toggle                        | True     |
+| Friendlies Share UAV Map | Whether teammates can see the UAV map effect too                 | Toggle                        | False    |
+| Reveal Mode             | How positions are shown: constant or a sweeping radar             | Mode (Constant / Sweeping)    | Constant |
+| Radar Sweep Interval    | Seconds between radar sweeps (Sweeping mode only)                 | Time                          | 1s       |
