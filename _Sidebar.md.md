@@ -19,6 +19,7 @@
   * [Summoner](Home#summoner)
 
 * **[Neutral](Home#neutral-roles)**
+  * [Cupid](Home#cupid)
   * [Demolitionist](Home#demolitionist)
   * [Duelist](Home#duelist)
   * [Frag](Home#frag)
@@ -35,6 +36,7 @@
   * [Incompetent](Home#incompetent)
   * [Memento](Home#memento)
   * [Misvote](Home#misvote)
+  * [Nullified](Home#nullified)
   * [Ruthless](Home#ruthless)
   * [Shuffle](Home#shuffle)
   * [Skilled](Home#skilled)
