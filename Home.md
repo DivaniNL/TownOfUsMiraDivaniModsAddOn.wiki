@@ -5,21 +5,22 @@
 
 | **Impostor Roles**        | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**                |
 | ------------------------- | --------------------------- | ------------------------------- | ---------------------------- |
-| [Cunctator](#cunctator)   | [Clockstopper](#clockstopper)     | [Demolitionist](#demolitionist) | [Armored](#armored)          |
-| [Deadlock](#deadlock)     | [Domesmith](#domesmith)     | [Duelist](#duelist)             | [Bear Trap](#bear-trap)      |
-| [Mosquito](#mosquito)     | [Portalmaker](#portalmaker)       | [Frag](#frag)                   | [Blindspot](#blindspot)      |
-| [Obfuscator](#obfuscator) | [Retributionist](#retributionist) | [Innocent](#innocent)           | [Bloody](#bloody)            |
-| [Recruiter](#recruiter)   | [Sentinel](#sentinel)             | [Opportunist](#opportunist)     | [Fragile](#fragile)          |
-| [Revenant](#revenant)     | [Thief](#thief)                   | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent)  |
-| [Silencer](#silencer)     |                             |                                 | [Memento](#memento)          |
-| [Summoner](#summoner)     |                             |                                 | [Misvote](#misvote)          |
-|                           |                             |                                 | [Ruthless](#ruthless)        |
-|                           |                             |                                 | [Shuffle](#shuffle)          |
-|                           |                             |                                 | [Skilled](#skilled)          |
-|                           |                             |                                 | [Sniper](#sniper)            |
-|                           |                             |                                 | [Sprout](#sprout)            |
-|                           |                             |                                 | [Strong](#strong)            |
-|                           |                             |                                 | [UAV](#uav)                  |
+| [Cunctator](#cunctator)   | [Clockstopper](#clockstopper)     | [Cupid](#cupid)                 | [Armored](#armored)          |
+| [Deadlock](#deadlock)     | [Domesmith](#domesmith)           | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
+| [Mosquito](#mosquito)     | [Portalmaker](#portalmaker)       | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
+| [Obfuscator](#obfuscator) | [Retributionist](#retributionist) | [Frag](#frag)                   | [Bloody](#bloody)            |
+| [Recruiter](#recruiter)   | [Sentinel](#sentinel)             | [Innocent](#innocent)           | [Fragile](#fragile)          |
+| [Revenant](#revenant)     | [Thief](#thief)                   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
+| [Silencer](#silencer)     |                                   | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
+| [Summoner](#summoner)     |                                   |                                 | [Misvote](#misvote)          |
+|                           |                                   |                                 | [Nullified](#nullified)      |
+|                           |                                   |                                 | [Ruthless](#ruthless)        |
+|                           |                                   |                                 | [Shuffle](#shuffle)          |
+|                           |                                   |                                 | [Skilled](#skilled)          |
+|                           |                                   |                                 | [Sniper](#sniper)            |
+|                           |                                   |                                 | [Sprout](#sprout)            |
+|                           |                                   |                                 | [Strong](#strong)            |
+|                           |                                   |                                 | [UAV](#uav)                  |
 
 ---
 
@@ -325,6 +326,30 @@ reach the normal kill threshold with their living members.
 
 ## Neutral Roles
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Cupid.png" />Cupid
+
+#### **Neutral Benign**
+
+Use Matchmake to make two people fall in love next round! You can Bestow your lovers to protect them once they are in love.
+You will win if your lvoers survive in the end.
+Cupid will change into a configured role or die after lover's death
+
+#### Game Options
+
+| Name                              | Description                                                                                  | Type                                                                       | Default          |
+| --------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------- |
+| Matchmake Cooldown                | The cooldown on the Matchmake ability                                                        | Time                                                                       | 10s              |
+| Bestow Cooldown                   | The cooldown on the Bestow (protect) ability                                                 | Time                                                                       | 25s              |
+| Bestow Duration                   | How long a Bestow shield stays active                                                        | Time                                                                       | 10s              |
+| Show Protection                   | Who can see the Bestow shield                                                                | Mode (Cupid / Cupid And Lovers / Everyone)                                 | Cupid And Lovers |
+| When A Lover Dies, Cupid          | What Cupid becomes when one of its lovers dies                                               | Mode (Becomes Crewmate / Amnesiac / Survivor / Mercenary / Jester / Dies)  | Becomes Amnesiac |
+| Lovers Know Cupid Exists          | Whether the lovers are told Cupid paired them                                                | Toggle                                                                     | True             |
+| Cupid Knows Lovers' Roles         | Whether Cupid sees the lovers' roles                                                         | Toggle                                                                     | True             |
+| Protect Lovers Separately         | Whether each lover can be Bestowed individually instead of both at once                      | Toggle                                                                     | False            |
+| Cupid is revived on Lovers Revive | When **When A Lover Dies** is set to **Dies** and both lovers are revived together (requires "Both Lovers Die And Revive Together"), Cupid is revived too | Toggle | False |
+
+---
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Demolitionist.png" />Demolitionist
 
 #### **Neutral Evil**
@@ -409,6 +434,7 @@ Innocent wins.
 | ------------------------ | ----------------------------------------------------- | ---------- | ------- |
 | Taunt Cooldown           | The cooldown on the Taunt ability                     | Time       | 25s     |
 | Can Taunt in First Round | Whether the Innocent can use Taunt before any meeting | Toggle     | False   |
+| Taunted Player Can Report Body | Whether the taunted killer can still report the Innocent's body | Toggle | False |
 
 ---
 
@@ -581,6 +607,22 @@ Someone with the Misvote modifier will always vote random, even when they skippe
 | Name                                | Description                                                                                       | Type   | Default |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------- | ------ | ------- |
 | Misvoted Prosecutor Prosecutes Random | When on, a Prosecutor with Misvote prosecutes a random player instead of their chosen target    | Toggle | True    |
+
+---
+
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Nullified.png" />Nullified
+
+### **Impostor**
+
+An Impostor with **Nullified** is immune to kill debuffs (Bait, Frosty,
+Diseased, Bloody, Aftermath, Noisemaker, Bear Trap). When **Silences Celebrity**
+is enabled, killing a Celebrity also does not announce their death.
+
+### Game Options
+
+| Name               | Description                                                  | Type   | Default |
+| ------------------ | ------------------------------------------------------------ | ------ | ------- |
+| Silences Celebrity | Whether killing a Celebrity does not announce their death    | Toggle | False   |
 
 ---
 
