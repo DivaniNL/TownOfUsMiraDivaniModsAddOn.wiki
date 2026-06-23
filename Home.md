@@ -3,17 +3,17 @@
 
 ## Contents
 
-| **Impostor Roles**        | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**                |
-| ------------------------- | --------------------------- | ------------------------------- | ---------------------------- |
-| [Councillor](#councillor) | [Clockstopper](#clockstopper)     | [Cupid](#cupid)                 | [Armored](#armored)          |
-| [Cunctator](#cunctator)   | [Domesmith](#domesmith)           | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
-| [Deadlock](#deadlock)     | [Portalmaker](#portalmaker)       | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
-| [Mosquito](#mosquito)     | [Retributionist](#retributionist) | [Frag](#frag)                   | [Bloody](#bloody)            |
-| [Obfuscator](#obfuscator) | [Sentinel](#sentinel)             | [Innocent](#innocent)           | [Fragile](#fragile)          |
-| [Recruiter](#recruiter)   | [Thief](#thief)                   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
-| [Revenant](#revenant)     |                                   | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
-| [Silencer](#silencer)     |                                   |                                 | [Misvote](#misvote)          |
-| [Summoner](#summoner)     |                                   |                                 | [Nullified](#nullified)      |
+| **Crewmate Roles**                | **Impostor Roles**        | **Neutral Roles**               | **Modifiers**                |
+| --------------------------------- | ------------------------- | ------------------------------- | ---------------------------- |
+| [Clockstopper](#clockstopper)     | [Councillor](#councillor) | [Cupid](#cupid)                 | [Armored](#armored)          |
+| [Domesmith](#domesmith)           | [Cunctator](#cunctator)   | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
+| [Portalmaker](#portalmaker)       | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
+| [Retributionist](#retributionist) | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Bloody](#bloody)            |
+| [Sentinel](#sentinel)             | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Fragile](#fragile)          |
+| [Thief](#thief)                   | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
+|                                   | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
+|                                   | [Silencer](#silencer)     |                                 | [Misvote](#misvote)          |
+|                                   | [Summoner](#summoner)     |                                 | [Nullified](#nullified)      |
 |                           |                                   |                                 | [Ruthless](#ruthless)        |
 |                           |                                   |                                 | [Shuffle](#shuffle)          |
 |                           |                                   |                                 | [Skilled](#skilled)          |
@@ -188,8 +188,7 @@ ejection. The bonus votes apply only to the meeting after the kill.
 
 The Cunctator is an Impostor whose kills leave **delayed bodies**. When the
 Cunctator kills, the victim's body does not appear immediately. It only spawns
-after a configurable delay, giving the Cunctator time to walk away before the
-body can be found or reported.
+after a configurable delay.
 
 #### Game Options
 
