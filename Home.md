@@ -187,7 +187,7 @@ ejection. The bonus votes apply only to the meeting after the kill.
 #### **Impostor Concealing**
 
 The Cunctator is an Impostor whose kills leave **delayed bodies**. When the
-Cunctator kills, the victim's body does not appear immediately — it only spawns
+Cunctator kills, the victim's body does not appear immediately. It only spawns
 after a configurable delay, giving the Cunctator time to walk away before the
 body can be found or reported.
 
