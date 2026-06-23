@@ -9,6 +9,7 @@
   * [Thief](Home#thief)
 
 * **[Impostor](Home#impostor-roles)**
+  * [Councillor](Home#councillor)
   * [Cunctator](Home#cunctator)
   * [Deadlock](Home#deadlock)
   * [Mosquito](Home#mosquito)
