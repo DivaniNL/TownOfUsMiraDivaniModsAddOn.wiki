@@ -5,15 +5,15 @@
 
 | **Impostor Roles**        | **Crewmate Roles**          | **Neutral Roles**               | **Modifiers**                |
 | ------------------------- | --------------------------- | ------------------------------- | ---------------------------- |
-| [Cunctator](#cunctator)   | [Clockstopper](#clockstopper)     | [Cupid](#cupid)                 | [Armored](#armored)          |
-| [Deadlock](#deadlock)     | [Domesmith](#domesmith)           | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
-| [Mosquito](#mosquito)     | [Portalmaker](#portalmaker)       | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
-| [Obfuscator](#obfuscator) | [Retributionist](#retributionist) | [Frag](#frag)                   | [Bloody](#bloody)            |
-| [Recruiter](#recruiter)   | [Sentinel](#sentinel)             | [Innocent](#innocent)           | [Fragile](#fragile)          |
-| [Revenant](#revenant)     | [Thief](#thief)                   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
-| [Silencer](#silencer)     |                                   | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
-| [Summoner](#summoner)     |                                   |                                 | [Misvote](#misvote)          |
-|                           |                                   |                                 | [Nullified](#nullified)      |
+| [Councillor](#councillor) | [Clockstopper](#clockstopper)     | [Cupid](#cupid)                 | [Armored](#armored)          |
+| [Cunctator](#cunctator)   | [Domesmith](#domesmith)           | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
+| [Deadlock](#deadlock)     | [Portalmaker](#portalmaker)       | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
+| [Mosquito](#mosquito)     | [Retributionist](#retributionist) | [Frag](#frag)                   | [Bloody](#bloody)            |
+| [Obfuscator](#obfuscator) | [Sentinel](#sentinel)             | [Innocent](#innocent)           | [Fragile](#fragile)          |
+| [Recruiter](#recruiter)   | [Thief](#thief)                   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
+| [Revenant](#revenant)     |                                   | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
+| [Silencer](#silencer)     |                                   |                                 | [Misvote](#misvote)          |
+| [Summoner](#summoner)     |                                   |                                 | [Nullified](#nullified)      |
 |                           |                                   |                                 | [Ruthless](#ruthless)        |
 |                           |                                   |                                 | [Shuffle](#shuffle)          |
 |                           |                                   |                                 | [Skilled](#skilled)          |
@@ -165,6 +165,22 @@ only ever interacts with Town of Us and Divani Mods modifiers.
 ---
 
 ## Impostor Roles
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Councillor.png" />Councillor
+
+#### **Impostor Support**
+
+The Councillor is an Impostor who turns kills into votes. Each kill grants
+**extra votes in the next meeting**, letting the Councillor swing or force an
+ejection. The bonus votes apply only to the meeting after the kill.
+
+#### Game Options
+
+| Name                                                | Description                                                                       | Type   | Default |
+| --------------------------------------------------- | --------------------------------------------------------------------------------- | ------ | ------- |
+| Gain the extra Votes from killing Knights and Mayors | Whether killing a player who has bonus votes (Knight, Mayor) grants those votes too | Toggle | False   |
+
+---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Cunctator.png" />Cunctator
 
@@ -416,6 +432,7 @@ until it moves again. Frag wins by outlasting the other killers.
 | Bomb Timer         | How long the bomb timer lasts once it starts     | Time       | 20s     |
 | Give Bomb Cooldown | The cooldown on the Give Bomb ability            | Time       | 25s     |
 | Frag Can Vent      | Whether the Frag can use vents                   | Toggle     | False   |
+| On Timelord Rewind | What happens to the bomb timer when a Timelord rewinds | Pause Timer / Rewind Timer | Pause Timer |
 
 
 ---
