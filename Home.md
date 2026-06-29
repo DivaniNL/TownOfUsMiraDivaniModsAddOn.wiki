@@ -7,11 +7,11 @@
 | --------------------------------- | ------------------------- | ------------------------------- | ---------------------------- |
 | [Clockstopper](#clockstopper)     | [Councillor](#councillor) | [Cupid](#cupid)                 | [Armored](#armored)          |
 | [Domesmith](#domesmith)           | [Cunctator](#cunctator)   | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
-| [Portalmaker](#portalmaker)       | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
-| [Retributionist](#retributionist) | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Bloody](#bloody)            |
-| [Sentinel](#sentinel)             | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Fragile](#fragile)          |
-| [Thief](#thief)                   | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
-|                                   | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
+| [Mage](#mage)                     | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
+| [Portalmaker](#portalmaker)       | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Bloody](#bloody)            |
+| [Retributionist](#retributionist) | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Fragile](#fragile)          |
+| [Sentinel](#sentinel)             | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
+| [Thief](#thief)                   | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
 |                                   | [Silencer](#silencer)     |                                 | [Misvote](#misvote)          |
 |                                   | [Summoner](#summoner)     |                                 | [Nullified](#nullified)      |
 |                           |                                   |                                 | [Ruthless](#ruthless)        |
@@ -20,6 +20,7 @@
 |                           |                                   |                                 | [Sniper](#sniper)            |
 |                           |                                   |                                 | [Sprout](#sprout)            |
 |                           |                                   |                                 | [Strong](#strong)            |
+|                           |                                   |                                 | [Tactical Insertion](#tactical-insertion) |
 |                           |                                   |                                 | [UAV](#uav)                  |
 
 ---
@@ -71,6 +72,39 @@ all Crewmates, or everyone).
 | Dome Active Seconds                          | How long each dome stays active after placement                                            | Time                                              | 10s         |
 | Allow Crewmate Kills In Dome                 | Whether Crewmate-aligned killers (Sheriff etc.) can still kill inside a dome               | Toggle                                            | False       |
 | Dome Visible To                              | Who can see the dome on screen                                                             | Mode (Domesmith / NonImpostor / Crewmates / Everyone) | Domesmith |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Mage.png" />Mage
+
+#### **Crewmate Power**
+
+The Mage is a Crewmate Power role with three spell abilities tied to a single
+shared cooldown. Cycle between **Shock Shield** (give a player a shield that
+kills any killer who attacks them), **Energize** (add an ability use to
+crewmates and remove one from everyone else), and **Illusion** (hide a player
+from killers for a short time). Use the spells to aid the crew or weaken the
+Impostors.
+
+#### Game Options
+
+| Name                              | Description                                                            | Type                                  | Default       |
+| --------------------------------- | --------------------------------------------------------------------- | ------------------------------------- | ------------- |
+| Spell Cooldown                    | Cooldown shared by all three spells                                    | Time                                  | 25s           |
+| Max Shock Shield Uses             | How many Shock Shields the Mage can cast (0 = ∞)                       | Number                                | 3             |
+| Max Energize Uses                 | How many Energize casts the Mage can use (0 = ∞)                       | Number                                | 3             |
+| Max Illusion Uses                 | How many Illusions the Mage can cast (0 = ∞)                           | Number                                | 3             |
+| Shock Shield Duration             | How long a Shock Shield stays active                                   | Time                                  | 12.5s         |
+| Target Sees Shock Shield          | Whether the shielded player can see their shield                       | Toggle                                | True          |
+| Notify Mage When Target Attacked  | Whether the Mage is alerted when a shielded player is attacked         | Toggle                                | True          |
+| Energize Applies                  | When an Energize cast takes effect                                     | Mode (After Delay / After Meeting)    | After Meeting |
+| Energize Delay                    | Delay before Energize applies (After Delay mode only)                 | Time                                  | 3s            |
+| Neutral Benign role uses are      | How Energize changes a Neutral Benign target's ability uses           | Mode (Removed / Added / Ignored)      | Removed       |
+| Illusion Duration                 | How long an Illusion hides the target                                  | Time                                  | 12.5s         |
+| Illusion Target Knows             | Whether the hidden player knows they are illusioned                    | Toggle                                | False         |
+| Crew Killing Sees Illusioned      | Whether Crew Killing roles can still see an illusioned player          | Toggle                                | True          |
+| Neutral Evil Sees Illusioned      | Whether Neutral Evil roles can still see an illusioned player          | Toggle                                | True          |
+| Neutral Benign Sees Illusioned    | Whether Neutral Benign roles can still see an illusioned player        | Toggle                                | True          |
 
 ---
 
@@ -137,6 +171,7 @@ reports** can list who passed through each beacon room (when enabled in options)
 | Place Beacon Cooldown        | The cooldown on the place-beacon button                    | Time       | 15s     |
 | Place Beacon Duration        | The channel time needed to place a beacon                  | Time       | 3s      |
 | Show Room Activity In Chat   | Whether meeting chat lists beacon room activity           | Toggle     | True    |
+| Show Bodies Found In Beacon Rooms | Whether meeting chat also reports bodies found in beacon rooms | Toggle | False   |
 
 ---
 
@@ -187,8 +222,9 @@ ejection. The bonus votes apply only to the meeting after the kill.
 #### **Impostor Concealing**
 
 The Cunctator is an Impostor whose kills leave **delayed bodies**. When the
-Cunctator kills, the victim's body does not appear immediately. It only spawns
-after a configurable delay.
+Cunctator kills, the victim's body does not appear immediately — it only spawns
+after a configurable delay, giving the Cunctator time to walk away before the
+body can be found or reported.
 
 #### Game Options
 
@@ -647,7 +683,7 @@ is enabled, killing a Celebrity also does not announce their death.
 ### **Impostor**
 
 A Ruthless Impostor's kills bypass Medic shields, Guardian Angel protection,
-Survivor vests, and (when enabled) the **first-death shield**.
+Survivor vests, and (when enabled) the **first-death shield**. When attacking an alerted or Shock Shielded shipmate both die
 
 ### Game Options
 
@@ -723,6 +759,23 @@ shenanigans). Sprout only handles Town of Us and Divani Mods modifiers.
 A Crewmate with **Strong** **cannot be guessed** in meetings — Guesser-style
 roles that try to guess their role will fail, making Strong a safe identity
 to bait with.
+
+---
+
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/TacticalInsertion.png" />Tactical Insertion
+
+### **Universal Utility**
+
+Mark your current position with the **Tactical Insertion** button. After the next
+meeting you respawn at the marked spot instead of the normal meeting spawn area.
+The mark is cleared once you respawn (or at the end of the round). On maps where you choose your spawn (Airship, looking at you), Tactical Insertion is always a spawn option if one is placed.
+
+### Game Options
+
+| Name                        | Description                                   | Type   | Default |
+| --------------------------- | --------------------------------------------- | ------ | ------- |
+| Tactical Insertion Uses     | How many times the holder can mark a spot     | Number | 1       |
+| Tactical Insertion Cooldown | The cooldown on the Tactical Insertion button | Time   | 25s     |
 
 ---
 
