@@ -3,6 +3,7 @@
 * **[Crewmate](Home#crewmate-roles)**
   * [Clockstopper](Home#clockstopper)
   * [Domesmith](Home#domesmith)
+  * [Mage](Home#mage)
   * [Portalmaker](Home#portalmaker)
   * [Retributionist](Home#retributionist)
   * [Sentinel](Home#sentinel)
@@ -44,4 +45,5 @@
   * [Sniper](Home#sniper)
   * [Sprout](Home#sprout)
   * [Strong](Home#strong)
+  * [Tactical Insertion](Home#tactical-insertion)
   * [UAV](Home#uav)
