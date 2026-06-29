@@ -65,7 +65,7 @@ all Crewmates, or everyone).
 | Name                                         | Description                                                                                | Type                                              | Default     |
 | -------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------- | ----------- |
 | Dome Charges                                 | How many domes the Domesmith starts with                                                   | Number                                            | 2           |
-| Tasks Required For Additional Dome Use       | Tasks needed to earn an extra dome use (0 = Off)                                           | Number                                            | 3           |
+| Tasks Required For Additional Dome Use       | Tasks needed to earn an extra dome use                                         | Number                                            | 3           |
 | Dome Size                                    | Visual / collision scale of each dome                                                      | Multiplier                                        | 0.25x       |
 | Place Dome Cooldown                          | The cooldown on the place-dome button                                                      | Time                                              | 25s         |
 | Place Dome Duration                          | The channel time needed to place a dome                                                    | Time                                              | 3s          |
@@ -91,9 +91,9 @@ Impostors.
 | Name                              | Description                                                            | Type                                  | Default       |
 | --------------------------------- | --------------------------------------------------------------------- | ------------------------------------- | ------------- |
 | Spell Cooldown                    | Cooldown shared by all three spells                                    | Time                                  | 25s           |
-| Max Shock Shield Uses             | How many Shock Shields the Mage can cast (0 = ∞)                       | Number                                | 3             |
-| Max Energize Uses                 | How many Energize casts the Mage can use (0 = ∞)                       | Number                                | 3             |
-| Max Illusion Uses                 | How many Illusions the Mage can cast (0 = ∞)                           | Number                                | 3             |
+| Max Shock Shield Uses             | How many Shock Shields the Mage can cast                      | Number                                | 3             |
+| Max Energize Uses                 | How many Energize casts the Mage can use                       | Number                                | 3             |
+| Max Illusion Uses                 | How many Illusions the Mage can cast                           | Number                                | 3             |
 | Shock Shield Duration             | How long a Shock Shield stays active                                   | Time                                  | 12.5s         |
 | Target Sees Shock Shield          | Whether the shielded player can see their shield                       | Toggle                                | True          |
 | Notify Mage When Target Attacked  | Whether the Mage is alerted when a shielded player is attacked         | Toggle                                | True          |
@@ -292,7 +292,7 @@ it always resolves **after** a regular Swapper.
 | Name                  | Description                                              | Type       | Default |
 | --------------------- | ------------------------------------------------------- | ---------- | ------- |
 | Initial Charges       | How many swap charges the Obfuscator starts with        | Number     | 1       |
-| Kills Per Extra Charge | Kills needed to earn each additional swap charge (0 = Off) | Number  | 2       |
+| Kills Per Extra Charge | Kills needed to earn each additional swap charge | Number  | 2       |
 
 ---
 
