@@ -1,12 +1,16 @@
+
 * **[Roles & modifiers](Home)**
 
 * **[Crewmate](Home#crewmate-roles)**
   * [Clockstopper](Home#clockstopper)
   * [Domesmith](Home#domesmith)
+  * [Locator](Home#locator)
   * [Mage](Home#mage)
+  * [Mole](Home#mole)
   * [Portalmaker](Home#portalmaker)
   * [Retributionist](Home#retributionist)
   * [Sentinel](Home#sentinel)
+  * [Telecom](Home#telecom)
   * [Thief](Home#thief)
 
 * **[Impostor](Home#impostor-roles)**
@@ -28,6 +32,7 @@
   * [Innocent](Home#innocent)
   * [Opportunist](Home#opportunist)
   * [Plague Doctor](Home#plague-doctor)
+  * [Watcher](Home#watcher)
 
 * **[Modifiers](Home#modifiers)**
   * [Armored](Home#armored)
