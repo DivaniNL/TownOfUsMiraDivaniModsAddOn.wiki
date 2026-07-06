@@ -7,14 +7,14 @@
 | --------------------------------- | ------------------------- | ------------------------------- | ---------------------------- |
 | [Clockstopper](#clockstopper)     | [Councillor](#councillor) | [Cupid](#cupid)                 | [Armored](#armored)          |
 | [Domesmith](#domesmith)           | [Cunctator](#cunctator)   | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
-| [Mage](#mage)                     | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
-| [Portalmaker](#portalmaker)       | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Bloody](#bloody)            |
-| [Retributionist](#retributionist) | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Fragile](#fragile)          |
-| [Sentinel](#sentinel)             | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
-| [Thief](#thief)                   | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
-|                                   | [Silencer](#silencer)     |                                 | [Misvote](#misvote)          |
-|                                   | [Summoner](#summoner)     |                                 | [Nullified](#nullified)      |
-|                           |                                   |                                 | [Ruthless](#ruthless)        |
+| [Locator](#locator)               | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
+| [Mage](#mage)                     | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Bloody](#bloody)            |
+| [Mole](#mole)                     | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Fragile](#fragile)          |
+| [Portalmaker](#portalmaker)       | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
+| [Retributionist](#retributionist) | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
+| [Sentinel](#sentinel)             | [Silencer](#silencer)     | [Watcher](#watcher)             | [Misvote](#misvote)          |
+| [Telecom](#telecom)               | [Summoner](#summoner)     |                                 | [Nullified](#nullified)      |
+| [Thief](#thief)                   |                           |                                 | [Ruthless](#ruthless)        |
 |                           |                                   |                                 | [Shuffle](#shuffle)          |
 |                           |                                   |                                 | [Skilled](#skilled)          |
 |                           |                                   |                                 | [Sniper](#sniper)            |
@@ -65,13 +65,31 @@ all Crewmates, or everyone).
 | Name                                         | Description                                                                                | Type                                              | Default     |
 | -------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------- | ----------- |
 | Dome Charges                                 | How many domes the Domesmith starts with                                                   | Number                                            | 2           |
-| Tasks Required For Additional Dome Use       | Tasks needed to earn an extra dome use                                         | Number                                            | 3           |
+| Tasks Required For Additional Dome Use       | Tasks needed to earn an extra dome use (0 = Off)                                           | Number                                            | 3           |
 | Dome Size                                    | Visual / collision scale of each dome                                                      | Multiplier                                        | 0.25x       |
 | Place Dome Cooldown                          | The cooldown on the place-dome button                                                      | Time                                              | 25s         |
 | Place Dome Duration                          | The channel time needed to place a dome                                                    | Time                                              | 3s          |
 | Dome Active Seconds                          | How long each dome stays active after placement                                            | Time                                              | 10s         |
 | Allow Crewmate Kills In Dome                 | Whether Crewmate-aligned killers (Sheriff etc.) can still kill inside a dome               | Toggle                                            | False       |
 | Dome Visible To                              | Who can see the dome on screen                                                             | Mode (Domesmith / NonImpostor / Crewmates / Everyone) | Domesmith |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Locator.png" />Locator
+
+#### **Crewmate Support**
+
+Mark players to give them the Noisemaker Modifier until the next meeting.
+
+#### Game Options
+
+| Name                                | Description                                                       | Type   | Default |
+| ----------------------------------- | ----------------------------------------------------------------- | ------ | ------- |
+| Mark Uses                           | How many marks the Locator starts with                            | Number | 5       |
+| Marks Per Round                     | How many marks the Locator can place per round                    | Number | 1       |
+| Earn More Uses After Tasks          | Whether finishing tasks grants extra mark uses                    | Toggle | False   |
+| Tasks Required For Additional Use   | Tasks needed to earn an extra mark use (shown when Earn More Uses is on) | Number | 3 |
+| Target Knows About Being Marked     | Whether a marked player is told they were marked                  | Toggle | False   |
 
 ---
 
@@ -91,9 +109,9 @@ Impostors.
 | Name                              | Description                                                            | Type                                  | Default       |
 | --------------------------------- | --------------------------------------------------------------------- | ------------------------------------- | ------------- |
 | Spell Cooldown                    | Cooldown shared by all three spells                                    | Time                                  | 25s           |
-| Max Shock Shield Uses             | How many Shock Shields the Mage can cast                      | Number                                | 3             |
-| Max Energize Uses                 | How many Energize casts the Mage can use                       | Number                                | 3             |
-| Max Illusion Uses                 | How many Illusions the Mage can cast                           | Number                                | 3             |
+| Max Shock Shield Uses             | How many Shock Shields the Mage can cast (0 = ∞)                       | Number                                | 3             |
+| Max Energize Uses                 | How many Energize casts the Mage can use (0 = ∞)                       | Number                                | 3             |
+| Max Illusion Uses                 | How many Illusions the Mage can cast (0 = ∞)                           | Number                                | 3             |
 | Shock Shield Duration             | How long a Shock Shield stays active                                   | Time                                  | 12.5s         |
 | Target Sees Shock Shield          | Whether the shielded player can see their shield                       | Toggle                                | True          |
 | Notify Mage When Target Attacked  | Whether the Mage is alerted when a shielded player is attacked         | Toggle                                | True          |
@@ -105,6 +123,24 @@ Impostors.
 | Crew Killing Sees Illusioned      | Whether Crew Killing roles can still see an illusioned player          | Toggle                                | True          |
 | Neutral Evil Sees Illusioned      | Whether Neutral Evil roles can still see an illusioned player          | Toggle                                | True          |
 | Neutral Benign Sees Illusioned    | Whether Neutral Benign roles can still see an illusioned player        | Toggle                                | True          |
+
+---
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Mole.png" />Mole
+
+#### **Crewmate Support**
+
+Dig vents around the map to connect a tunnel network.
+
+#### Game Options
+
+| Name                              | Description                                                                 | Type                                              | Default    |
+| --------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------- | ---------- |
+| Dig Cooldown                      | The cooldown on the Dig ability                                             | Time                                              | 25s        |
+| Max Number Of Mole Vents Per Game | How many vents the Mole can dig in a single game                            | Number                                            | 4          |
+| Rounds Mole Vents Last            | How many rounds a dug vent stays before disappearing (0 = whole game)       | Number                                            | 2          |
+| Who Can Use Mole Vents            | Which players may travel through the Mole's vents                           | Mode (Crewmates / Anyone / Mole)                  | Crewmates  |
+| Vent Visibility                   | When the dug vent becomes visible to others                                | Mode (Immediate / After Use / After Next Meeting) | Immediate  |
+| Dig Delay                         | Channel time to dig a vent (shown when Vent Visibility is Immediate)        | Time                                              | 3s         |
 
 ---
 
@@ -175,6 +211,22 @@ reports** can list who passed through each beacon room (when enabled in options)
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Telecom.png" />Telecom
+
+#### **Crewmate Support**
+
+Transmit to a player to open a private chat!
+
+#### Game Options
+
+| Name                 | Description                                                        | Type                          | Default   |
+| -------------------- | ----------------------------------------------------------------- | ----------------------------- | --------- |
+| Telecom Is Anonymous | Whether the target does not see who transmitted to them           | Toggle                        | False     |
+| Target Selection     | When the Telecom picks who to transmit to                         | Mode (Mid-Round / Meeting)    | Mid-Round |
+| Transmission Delay   | Channel time to open the transmission (Mid-Round mode only)       | Time                          | 3s        |
+| Transmission Cooldown | The cooldown on the Transmission ability (Mid-Round mode only)   | Time                          | 25s       |
+
+---
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Thief.png" />Thief
 
 #### **Crewmate Power**
@@ -292,7 +344,7 @@ it always resolves **after** a regular Swapper.
 | Name                  | Description                                              | Type       | Default |
 | --------------------- | ------------------------------------------------------- | ---------- | ------- |
 | Initial Charges       | How many swap charges the Obfuscator starts with        | Number     | 1       |
-| Kills Per Extra Charge | Kills needed to earn each additional swap charge | Number  | 2       |
+| Kills Per Extra Charge | Kills needed to earn each additional swap charge (0 = Off) | Number  | 2       |
 
 ---
 
@@ -535,6 +587,36 @@ option can turn them into an Amnesiac at the next meeting.
 | Infect Killer On Death  | Whether killing the Plague Doctor also infects the killer (shown when Can Win While Dead is on) | Toggle | False |
 | Notify Players When Infection Is Close | Whether all players get a warning near full infection       | Toggle     | True    |
 | Notify When Uninfected Players Left | Uninfected-player threshold for the warning                 | Number     | 3       |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Watcher.png" />Watcher
+
+#### **Neutral Killing**
+
+Call out Red Light, Green Light. Anyone who moves during Red Light after the Grace Period, dies
+
+#### Game Options
+
+| Name                                              | Description                                                                          | Type   | Default |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------ | ------ | ------- |
+| Green Light Min Duration                          | Shortest a Green Light phase can last                                                | Time   | 2s      |
+| Green Light Max Duration                          | Longest a Green Light phase can last                                                 | Time   | 10s     |
+| Red Light Duration                                | How long each Red Light phase lasts                                                  | Time   | 4s      |
+| Red Light Grace Period                            | Grace time at Red Light start before movement kills                                  | Time   | 0.4s    |
+| Red Light, Green Light Loops                      | How many red/green cycles per activation                                             | Number | 2       |
+| Kill Cooldown                                     | The Watcher's kill cooldown                                                          | Time   | 25s     |
+| Watch Cooldown                                    | The cooldown on the Watch (Red Light, Green Light) ability                           | Time   | 25s     |
+| Initial Watch Charges                             | How many Watch charges the Watcher starts with                                      | Number | 0       |
+| Kills Required for Extra Watch Charge             | Kills needed to earn each additional Watch charge                                    | Number | 3       |
+| Punish Movers Instantly                           | Whether moving during Red Light kills instantly instead of on a delay               | Toggle | True    |
+| Link Watch & Kill Cooldowns                       | Whether the Watch and kill buttons share a cooldown                                 | Toggle | True    |
+| Kills during Red Light, Green Light count towards next charge | Whether kills during Red Light, Green Light earn charge progress (shown when cooldowns unlinked) | Toggle | False |
+| Enable Gunshot Sound effect on Deaths             | Whether a gunshot sound plays on Red Light kills                                     | Toggle | True    |
+| Block Sabotage during Red Light, Green Light      | Whether sabotage is disabled during Red Light, Green Light                           | Toggle | True    |
+| Disable Emergency Button during Red Light, Green Light | Whether the emergency button is disabled during Red Light, Green Light           | Toggle | True    |
+| Ghostwalkers Must Freeze                          | Whether ghost-walking players must also freeze during Red Light                     | Toggle | True    |
+| Watcher Can Vent                                  | Whether the Watcher can use vents                                                   | Toggle | True    |
 
 ---
 
