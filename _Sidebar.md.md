@@ -12,6 +12,7 @@
   * [Sentinel](Home#sentinel)
   * [Telecom](Home#telecom)
   * [Thief](Home#thief)
+  * [Workhorse](Home#workhorse)
 
 * **[Impostor](Home#impostor-roles)**
   * [Councillor](Home#councillor)
@@ -37,6 +38,7 @@
 * **[Modifiers](Home#modifiers)**
   * [Armored](Home#armored)
   * [Bear Trap](Home#bear-trap)
+  * [Betrayer](Home#betrayer)
   * [Blindspot](Home#blindspot)
   * [Bloody](Home#bloody)
   * [Fragile](Home#fragile)
