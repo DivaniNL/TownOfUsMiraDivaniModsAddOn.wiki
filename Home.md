@@ -7,14 +7,16 @@
 | --------------------------------- | ------------------------- | ------------------------------- | ---------------------------- |
 | [Clockstopper](#clockstopper)     | [Councillor](#councillor) | [Cupid](#cupid)                 | [Armored](#armored)          |
 | [Domesmith](#domesmith)           | [Cunctator](#cunctator)   | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
-| [Locator](#locator)               | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Blindspot](#blindspot)      |
-| [Mage](#mage)                     | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Bloody](#bloody)            |
-| [Mole](#mole)                     | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Fragile](#fragile)          |
-| [Portalmaker](#portalmaker)       | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
-| [Retributionist](#retributionist) | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
-| [Sentinel](#sentinel)             | [Silencer](#silencer)     | [Watcher](#watcher)             | [Misvote](#misvote)          |
-| [Telecom](#telecom)               | [Summoner](#summoner)     |                                 | [Nullified](#nullified)      |
-| [Thief](#thief)                   |                           |                                 | [Ruthless](#ruthless)        |
+| [Locator](#locator)               | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Betrayer](#betrayer)        |
+| [Mage](#mage)                     | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Blindspot](#blindspot)      |
+| [Mole](#mole)                     | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Bloody](#bloody)            |
+| [Portalmaker](#portalmaker)       | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Fragile](#fragile)          |
+| [Retributionist](#retributionist) | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent)  |
+| [Sentinel](#sentinel)             | [Silencer](#silencer)     | [Watcher](#watcher)             | [Memento](#memento)          |
+| [Telecom](#telecom)               | [Summoner](#summoner)     |                                 | [Misvote](#misvote)          |
+| [Thief](#thief)                   |                           |                                 | [Nullified](#nullified)      |
+| [Workhorse](#workhorse)           |                           |                                 |                              |
+|                           |                                   |                                 | [Ruthless](#ruthless)        |
 |                           |                                   |                                 | [Shuffle](#shuffle)          |
 |                           |                                   |                                 | [Skilled](#skilled)          |
 |                           |                                   |                                 | [Sniper](#sniper)            |
@@ -137,8 +139,12 @@ Dig vents around the map to connect a tunnel network.
 | --------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------- | ---------- |
 | Dig Cooldown                      | The cooldown on the Dig ability                                             | Time                                              | 25s        |
 | Max Number Of Mole Vents Per Game | How many vents the Mole can dig in a single game                            | Number                                            | 4          |
+| Earn More Vents After Tasks       | Whether finishing tasks grants extra vents to dig                           | Toggle                                            | False      |
+| Tasks Required For Additional Vent | Tasks needed to earn an extra vent (shown when Earn More Vents is on)      | Number                                            | 3          |
+| Time In Mole Vents Before Kick Out | How long a player may stay in the Mole vent network before being kicked out (only for roles that cannot normally vent, and the Mole itself) | Time | 10s |
+| Mole Vent Cooldown                | The cooldown on the Mole vent button                                       | Time                                              | 10s        |
 | Rounds Mole Vents Last            | How many rounds a dug vent stays before disappearing (0 = whole game)       | Number                                            | 2          |
-| Who Can Use Mole Vents            | Which players may travel through the Mole's vents                           | Mode (Crewmates / Anyone / Mole)                  | Crewmates  |
+| Who Can Use Mole Vents            | Which players may travel through the Mole's vents                           | Mode (Crewmates / Anyone / Mole)                  | Anyone     |
 | Vent Visibility                   | When the dug vent becomes visible to others                                | Mode (Immediate / After Use / After Next Meeting) | Immediate  |
 | Dig Delay                         | Channel time to dig a vent (shown when Vent Visibility is Immediate)        | Time                                              | 3s         |
 
@@ -184,6 +190,7 @@ and Concealing impostors and the Glitch cannot use their buttons.
 | Vengeful Soul Speed           | Speed multiplier applied to the Vengeful Soul                          | Multiplier                    | 1.05x   |
 | Vengeful Soul Visible To      | Who can see the Vengeful Soul                                          | Mode (All / Evil / Killer)    | All     |
 | Only Turn Into Vengeful Soul Once | Whether the Retributionist gets the revenge chance only on the first death | Toggle               | True    |
+| Continues Game In Final 3      | Whether a living Retributionist keeps the game running in the final 3   | Toggle                        | False   |
 | Revenge Breaks Through Shields | Whether the revenge kill bypasses shields                            | Toggle                        | False   |
 | Revenge Triggers On Crewmate Kill | Whether revenge still triggers when a Crewmate-aligned killer (Sheriff, Veteran, etc.) is the one who kills the Retributionist | Toggle | False   |
 
@@ -248,6 +255,25 @@ only ever interacts with Town of Us and Divani Mods modifiers.
 | Pickpocket Duration                | The channel time needed to complete a Pickpocket              | Time       | 3s      |
 | Pickpocket Range                   | The range of the Pickpocket ability                           | Multiplier | 1x      |
 | Stealing Lover Breaks Their Heart  | When stealing **Lover**, the player who lost it dies heartbroken after the pair is swapped | Toggle | True |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Workhorse.png" />Workhorse
+
+#### **Crewmate Power**
+
+A crewmate that gets a set number of extra tasks after they completed their originbal list. Completing this total list can give thye crew an instant Crewmate win, but killers are alerted once you get closer to being done.
+
+#### Game Options
+
+| Name                                     | Description                                                                        | Type   | Default |
+| ---------------------------------------- | ---------------------------------------------------------------------------------- | ------ | ------- |
+| Extra Long tasks                         | Long tasks added to the extra list                                                 | Number | 2       |
+| Extra Short tasks                        | Short tasks added to the extra list                                                | Number | 3       |
+| Extra Common tasks                       | Common tasks added to the extra list                                               | Number | 1       |
+| Notify Evils Of Finished Initial Task List | Whether evils are told when the Workhorse completes the original task list        | Toggle | True    |
+| Extra Tasks Left When Revealed           | Extra tasks remaining at which the Workhorse is revealed to the evils with an arrow | Number | 2       |
+| Workhorse Continues Game                 | Whether a living Workhorse keeps the game running (Power Crew)                     | Toggle | False   |
 
 ---
 
@@ -649,6 +675,24 @@ them near the kill.
 | Name                      | Description                                                | Type       | Default |
 | ------------------------- | ---------------------------------------------------------- | ---------- | ------- |
 | Bear Trap Freeze Duration | How long the killer is frozen after triggering Bear Trap   | Time       | 4s      |
+
+---
+
+## <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Betrayer.png" />Betrayer
+
+### **Alliance (Impostor only)**
+
+An Impostor alliance modifier that turns on their own team. They win like a Neutral Killer: be the last killer standing. Impostors will gain information about the Betrayer's identity when only a set number of people are alive or if one impostor is kileld when you have more then 2 impostor aligned people. Betrayers never win with the impostors together.
+
+### Game Options
+
+| Name                 | Description                                              | Type   | Default |
+| -------------------- | -------------------------------------------------------- | ------ | ------- |
+| Can Sabotage         | Whether the Betrayer can still call sabotages            | Toggle | True    |
+| Has Impostor Vision  | Whether the Betrayer keeps Impostor vision               | Toggle | True    |
+| Kill Cooldown        | The Betrayer's kill cooldown                             | Time   | 17s     |
+| Reveal At Players Left (2 Imp-Aligned)  | Alive players left at which the Impostors learn who the Betrayer is, while 2 Impostor-aligned players are alive | Number | 5 |
+| Reveal At Players Left (3+ Imp-Aligned) | Alive players left at which the Impostors learn who the Betrayer is, while 3 or more Impostor-aligned players are alive | Number | 8 |
 
 ---
 
