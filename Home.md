@@ -12,10 +12,9 @@
 | [Mole](#mole)                     | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Bloody](#bloody)            |
 | [Portalmaker](#portalmaker)       | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Fragile](#fragile)          |
 | [Retributionist](#retributionist) | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent)  |
-| [Sentinel](#sentinel)             | [Silencer](#silencer)     | [Watcher](#watcher)             | [Memento](#memento)          |
-| [Telecom](#telecom)               | [Summoner](#summoner)     |                                 | [Misvote](#misvote)          |
-| [Thief](#thief)                   |                           |                                 | [Nullified](#nullified)      |
-| [Workhorse](#workhorse)           |                           |                                 |                              |
+| [Sentinel](#sentinel)             | [Silencer](#silencer)     | [Thief](#thief)                 | [Memento](#memento)          |
+| [Telecom](#telecom)               | [Summoner](#summoner)     | [Watcher](#watcher)             | [Misvote](#misvote)          |
+| [Workhorse](#workhorse)           |                           |                                 | [Nullified](#nullified)      |
 |                           |                                   |                                 | [Ruthless](#ruthless)        |
 |                           |                                   |                                 | [Shuffle](#shuffle)          |
 |                           |                                   |                                 | [Skilled](#skilled)          |
@@ -115,8 +114,9 @@ Impostors.
 | Max Energize Uses                 | How many Energize casts the Mage can use (0 = ∞)                       | Number                                | 3             |
 | Max Illusion Uses                 | How many Illusions the Mage can cast (0 = ∞)                           | Number                                | 3             |
 | Shock Shield Duration             | How long a Shock Shield stays active                                   | Time                                  | 12.5s         |
-| Target Sees Shock Shield          | Whether the shielded player can see their shield                       | Toggle                                | True          |
+| Who Sees The Shock Shield         | Who can see the Shock Shield on the target                             | Mode (Mage / Mage And Target / Teammates) | Mage And Target |
 | Notify Mage When Target Attacked  | Whether the Mage is alerted when a shielded player is attacked         | Toggle                                | True          |
+| Shock Shield Reacts To Interactions | Whether interactions (Veteran-style) also get killed by the Shock Shield | Toggle                              | True          |
 | Energize Applies                  | When an Energize cast takes effect                                     | Mode (After Delay / After Meeting)    | After Meeting |
 | Energize Delay                    | Delay before Energize applies (After Delay mode only)                 | Time                                  | 3s            |
 | Neutral Benign role uses are      | How Energize changes a Neutral Benign target's ability uses           | Mode (Removed / Added / Ignored)      | Removed       |
@@ -187,7 +187,7 @@ and Concealing impostors and the Glitch cannot use their buttons.
 | Name                          | Description                                                            | Type                          | Default |
 | ----------------------------- | ---------------------------------------------------------------------- | ----------------------------- | ------- |
 | Revenge Timer (per map)       | Time the Vengeful Soul has to find and kill its killer (set per map: Skeld 30s, MIRA HQ 45s, Polus/Fungle 60s, Airship 90s) | Time | 30s     |
-| Vengeful Soul Speed           | Speed multiplier applied to the Vengeful Soul                          | Multiplier                    | 1.05x   |
+| Vengeful Soul Speed           | Speed multiplier applied to the Vengeful Soul                          | Multiplier                    | 1.00x   |
 | Vengeful Soul Visible To      | Who can see the Vengeful Soul                                          | Mode (All / Evil / Killer)    | All     |
 | Only Turn Into Vengeful Soul Once | Whether the Retributionist gets the revenge chance only on the first death | Toggle               | True    |
 | Continues Game In Final 3      | Whether a living Retributionist keeps the game running in the final 3   | Toggle                        | False   |
@@ -232,29 +232,6 @@ Transmit to a player to open a private chat!
 | Target Selection     | When the Telecom picks who to transmit to                         | Mode (Mid-Round / Meeting)    | Mid-Round |
 | Transmission Delay   | Channel time to open the transmission (Mid-Round mode only)       | Time                          | 3s        |
 | Transmission Cooldown | The cooldown on the Transmission ability (Mid-Round mode only)   | Time                          | 25s       |
-
----
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Thief.png" />Thief
-
-#### **Crewmate Power**
-
-The Thief is a Crewmate that can steal modifiers from other players, including
-**Alliance** modifiers such as **Lover**. Use your **Pickpocket** ability on a
-nearby player to either take one of their modifiers, or, if they have none,
-give them a random modifier. Stolen modifiers are applied to the Thief
-and appear in the end-game summary. Stealing **Lover** re-links the
-Thief with the victim's partner; the victim is no longer in the pair. The Thief
-only ever interacts with Town of Us and Divani Mods modifiers.
-
-#### Game Options
-
-| Name                  | Description                                                   | Type       | Default |
-| --------------------- | ------------------------------------------------------------- | ---------- | ------- |
-| Max Stolen Modifiers               | How many modifiers the Thief can hold at once                 | Number     | 2       |
-| Pickpocket Cooldown                | The cooldown on the Pickpocket ability                        | Time       | 25s     |
-| Pickpocket Duration                | The channel time needed to complete a Pickpocket              | Time       | 3s      |
-| Pickpocket Range                   | The range of the Pickpocket ability                           | Multiplier | 1x      |
-| Stealing Lover Breaks Their Heart  | When stealing **Lover**, the player who lost it dies heartbroken after the pair is swapped | Toggle | True |
 
 ---
 
@@ -388,7 +365,9 @@ The Recruiter takes up one of the Impostor role slots.
 
 | Name                             | Description                                                                 | Type   | Default |
 | -------------------------------- | --------------------------------------------------------------------------- | ------ | ------- |
-| Recruited Impostor Becomes Assassin | If on, the recruit also receives Impostor Assassin (Amnesiac-style); if off, they stay a plain vanilla Impostor | Toggle | False |
+| Recruited Impostor Becomes Assassin | If on, the recruit also receives Impostor Assassin (Amnesiac-style); if off, they stay a plain vanilla Impostor | Toggle | True |
+| Recruit Can't Pick Existing Impostor Roles | Whether roles already in play are removed from the Recruit's pick list | Toggle | True |
+| Recruit Must Be Guessed As | Which role the Recruit can be guessed as | Mode (Recruit / New Role / Recruit or New Role) | New Role |
 
 ---
 
@@ -545,6 +524,8 @@ until it moves again. Frag wins by outlasting the other killers.
 | Bomb Timer         | How long the bomb timer lasts once it starts     | Time       | 20s     |
 | Give Bomb Cooldown | The cooldown on the Give Bomb ability            | Time       | 25s     |
 | Frag Can Vent      | Whether the Frag can use vents                   | Toggle     | False   |
+| Cleric Cleanse Defuses Frag | Whether a Cleric cleanse removes the bomb from the holder | Toggle | True |
+| Frag Negates Veteran Alerts | Whether a Veteran on alert still dies to the bomb | Toggle | True |
 | On Timelord Rewind | What happens to the bomb timer when a Timelord rewinds | Pause Timer / Rewind Timer | Pause Timer |
 
 
@@ -565,12 +546,13 @@ Innocent wins.
 | Taunt Cooldown           | The cooldown on the Taunt ability                     | Time       | 25s     |
 | Can Taunt in First Round | Whether the Innocent can use Taunt before any meeting | Toggle     | False   |
 | Taunted Player Can Report Body | Whether the taunted killer can still report the Innocent's body | Toggle | False |
+| Taunts Break Shields     | Whether a taunted killer's attack goes through the Innocent's shield (Ruthless-like) | Toggle | True |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Opportunist.png" />Opportunist
 
-#### **Neutral Outlier**
+#### **Neutral Evil**
 
 The Opportunist is a Neutral role that wins by collecting votes on the same
 targets they vote for. After the Opportunist votes a player, every other vote
@@ -581,7 +563,8 @@ on that target during the meeting counts toward their win goal. Use the Wildcard
 | Name                          | Description                                                   | Type       | Default |
 | ----------------------------- | ------------------------------------------------------------- | ---------- | ------- |
 | Required Number of Votes      | How many collected votes the Opportunist needs to win         | Number     | 15      |
-| Opportunist can use Wildcard  | Adds a one-time Wildcard meeting button that auto-targets the eventual majority vote | Toggle | True |
+| Max Votes Collected Per Meeting | Cap on how many votes the Opportunist can collect in a single meeting | Number | 5      |
+| Opportunist can use Wildcard  | Adds a one-time Wildcard meeting button that auto-targets the eventual majority vote | Toggle | False |
 
 ---
 
@@ -613,6 +596,34 @@ option can turn them into an Amnesiac at the next meeting.
 | Infect Killer On Death  | Whether killing the Plague Doctor also infects the killer (shown when Can Win While Dead is on) | Toggle | False |
 | Notify Players When Infection Is Close | Whether all players get a warning near full infection       | Toggle     | True    |
 | Notify When Uninfected Players Left | Uninfected-player threshold for the warning                 | Number     | 3       |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Thief.png" />Thief
+
+#### **Neutral Killing**
+
+The Thief is a Neutral Killing role that steals modifiers from other players and
+kills to be the last one standing. Use your **Pickpocket** ability on a nearby
+player to either take one of their modifiers, or, if they have none, gain a random
+one. Crewmate, Universal, Neutral and Impostor modifiers can all be stolen; the
+**Saboteur** modifier cannot. Stealing an Impostor **Assassin** or **Double Shot**
+turns it into its Neutral Killing version, and taking a Double Shot without an
+Assassin grants the Assassin as well. Stolen modifiers are applied to the Thief and
+appear in the end-game summary. Stealing **Lover** re-links the Thief with the
+victim's partner; the victim is no longer in the pair. The Thief only ever
+interacts with Town of Us and Divani Mods modifiers.
+
+#### Game Options
+
+| Name                  | Description                                                   | Type       | Default |
+| --------------------- | ------------------------------------------------------------- | ---------- | ------- |
+| Max Stolen Modifiers               | How many modifiers the Thief can hold at once                 | Number     | 2       |
+| Kill Cooldown                      | The cooldown on the Kill ability                              | Time       | 25s     |
+| Pickpocket Cooldown                | The cooldown on the Pickpocket ability                        | Time       | 25s     |
+| Pickpocket Duration                | The channel time needed to complete a Pickpocket              | Time       | 3s      |
+| Stealing Lover Breaks Their Heart  | When stealing **Lover**, the player who lost it dies heartbroken after the pair is swapped | Toggle | True |
+| Thief Can Vent                     | Whether the Thief can use vents                               | Toggle     | True    |
 
 ---
 
@@ -808,14 +819,8 @@ is enabled, killing a Celebrity also does not announce their death.
 
 ### **Impostor**
 
-A Ruthless Impostor's kills bypass Medic shields, Guardian Angel protection,
-Survivor vests, and (when enabled) the **first-death shield**. When attacking an alerted or Shock Shielded shipmate both die
-
-### Game Options
-
-| Name                      | Description                                                       | Type       | Default |
-| ------------------------- | ----------------------------------------------------------------- | ---------- | ------- |
-| Bypass First Death Shield | Whether Ruthless kills ignore the first-death shield              | Toggle     | True    |
+A Ruthless Impostor's kills bypass Medic shields, Guardian Angel protection and
+Survivor vests. The **first-death shield** is never bypassed. When attacking an alerted or Shock Shielded shipmate both die
 
 ---
 
