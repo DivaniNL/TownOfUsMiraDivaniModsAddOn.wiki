@@ -11,7 +11,6 @@
   * [Retributionist](Home#retributionist)
   * [Sentinel](Home#sentinel)
   * [Telecom](Home#telecom)
-  * [Thief](Home#thief)
   * [Workhorse](Home#workhorse)
 
 * **[Impostor](Home#impostor-roles)**
@@ -33,6 +32,7 @@
   * [Innocent](Home#innocent)
   * [Opportunist](Home#opportunist)
   * [Plague Doctor](Home#plague-doctor)
+  * [Thief](Home#thief)
   * [Watcher](Home#watcher)
 
 * **[Modifiers](Home#modifiers)**
