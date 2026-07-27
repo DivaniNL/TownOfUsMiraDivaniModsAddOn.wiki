@@ -180,7 +180,7 @@ next meeting ends.
 When you get killed, you spawn on a random vent as the **Vengeful Soul** and get
 a limited time to find and kill your killer. If you succeed, you get to live
 again. If you fail, you become a normal ghost. Your killer cannot vent or report,
-and Concealing impostors and the Glitch cannot use their buttons.
+and Concealing Impostors and the Glitch cannot use their buttons.
 
 #### Game Options
 
@@ -228,7 +228,7 @@ Transmit to a player to open a private chat!
 
 | Name                 | Description                                                        | Type                          | Default   |
 | -------------------- | ----------------------------------------------------------------- | ----------------------------- | --------- |
-| Telecom Is Anonymous | Whether the target does not see who transmitted to them           | Toggle                        | False     |
+| Telecom Is Anonymous | Whether the target does not see who transmitted to them           | Toggle                        | True     |
 | Target Selection     | When the Telecom picks who to transmit to                         | Mode (Mid-Round / Meeting)    | Mid-Round |
 | Transmission Delay   | Channel time to open the transmission (Mid-Round mode only)       | Time                          | 3s        |
 | Transmission Cooldown | The cooldown on the Transmission ability (Mid-Round mode only)   | Time                          | 25s       |
@@ -239,7 +239,7 @@ Transmit to a player to open a private chat!
 
 #### **Crewmate Power**
 
-A crewmate that gets a set number of extra tasks after they completed their originbal list. Completing this total list can give thye crew an instant Crewmate win, but killers are alerted once you get closer to being done.
+A Crewmate that gets a set number of extra tasks after they completed their original list. Completing this total list can give the crew an instant Crewmate win, but killers are alerted once you get closer to being done.
 
 #### Game Options
 
@@ -439,8 +439,8 @@ reach the normal kill threshold with their living members.
 #### **Neutral Benign**
 
 Use Matchmake to make two people fall in love next round! You can Bestow your lovers to protect them once they are in love.
-You will win if your lvoers survive in the end.
-Cupid will change into a configured role or die after lover's death
+You will win if your lovers survive in the end.
+Cupid will change into a configured role or die after a lover's death.
 
 #### Game Options
 
@@ -492,8 +492,8 @@ the sabotage countdown length is configurable per map.
 
 #### **Neutral Outlier**
 
-Challenge a shipmate to a duel! You are anonymous to the challenger and are seperated from the other shipmates
-Both you and the challenger get teleported to the closest two rooms and then you have to fight it out. If you win a set amount of duels you win alone or leave in victory. But watch out. You also have a limited amnount of lives. If you lost your last life, you die (and pray for an altruist)
+Challenge a shipmate to a duel! You are anonymous to the challenger and are separated from the other shipmates.
+Both you and the challenger get teleported to the closest two rooms and then you have to fight it out. If you win a set amount of duels you win alone or leave in victory. But watch out. You also have a limited amount of lives. If you lose your last life, you die (and pray for an Altruist).
 
 #### Game Options
 
@@ -556,7 +556,7 @@ Innocent wins.
 
 The Opportunist is a Neutral role that wins by collecting votes on the same
 targets they vote for. After the Opportunist votes a player, every other vote
-on that target during the meeting counts toward their win goal. Use the Wildcard button to count Skip votes once
+on that target during the meeting counts toward their win goal. Use the Wildcard button to count Skip votes once.
 
 #### Game Options
 
@@ -564,7 +564,7 @@ on that target during the meeting counts toward their win goal. Use the Wildcard
 | ----------------------------- | ------------------------------------------------------------- | ---------- | ------- |
 | Required Number of Votes      | How many collected votes the Opportunist needs to win         | Number     | 15      |
 | Max Votes Collected Per Meeting | Cap on how many votes the Opportunist can collect in a single meeting | Number | 5      |
-| Opportunist can use Wildcard  | Adds a one-time Wildcard meeting button that auto-targets the eventual majority vote | Toggle | False |
+| Opportunist can use Wildcard  | Adds a one-time Wildcard meeting button that allow Skip votes to count towards your tally once | Toggle | False |
 
 ---
 
@@ -631,7 +631,7 @@ interacts with Town of Us and Divani Mods modifiers.
 
 #### **Neutral Killing**
 
-Call out Red Light, Green Light. Anyone who moves during Red Light after the Grace Period, dies
+Call out Red Light, Green Light. Anyone who moves during Red Light after the Grace Period dies.
 
 #### Game Options
 
@@ -663,7 +663,7 @@ Call out Red Light, Green Light. Anyone who moves during Red Light after the Gra
 
 ### **Universal**
 
-You are protected from a set amount of attacks. Your tally of protections amount will update after a meeting, if you haven't already died at that point.
+You are protected from a set amount of attacks. Your tally of protections will update after a meeting, if you haven't already died at that point.
 
 ### Game Options
 
@@ -693,7 +693,7 @@ them near the kill.
 
 ### **Alliance (Impostor only)**
 
-An Impostor alliance modifier that turns on their own team. They win like a Neutral Killer: be the last killer standing. Impostors will gain information about the Betrayer's identity when only a set number of people are alive or if one impostor is kileld when you have more then 2 impostor aligned people. Betrayers never win with the impostors together.
+An Impostor alliance modifier that turns on their own team. They win like a Neutral Killer: be the last killer standing. Impostors will gain information about the Betrayer's identity when only a set number of people are alive, or if one Impostor is killed when you have more than 2 Impostor-aligned people. Betrayers never win together with the Impostors.
 
 ### Game Options
 
@@ -789,7 +789,7 @@ but also risky if you were the bait.
 
 ### **Universal**
 
-Someone with the Misvote modifier will always vote random, even when they skipped voting, removing the vote from the original vote target.
+Someone with the Misvote modifier will always vote randomly, even when they skipped voting, removing the vote from the original vote target.
 
 ### Game Options
 
