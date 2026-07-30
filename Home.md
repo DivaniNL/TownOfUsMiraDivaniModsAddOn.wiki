@@ -10,11 +10,11 @@
 | [Locator](#locator)               | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Betrayer](#betrayer)        |
 | [Mage](#mage)                     | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Blindspot](#blindspot)      |
 | [Mole](#mole)                     | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Bloody](#bloody)            |
-| [Portalmaker](#portalmaker)       | [Recruiter](#recruiter)   | [Opportunist](#opportunist)     | [Fragile](#fragile)          |
-| [Retributionist](#retributionist) | [Revenant](#revenant)     | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent)  |
-| [Sentinel](#sentinel)             | [Silencer](#silencer)     | [Thief](#thief)                 | [Memento](#memento)          |
-| [Telecom](#telecom)               | [Summoner](#summoner)     | [Watcher](#watcher)             | [Misvote](#misvote)          |
-| [Workhorse](#workhorse)           |                           |                                 | [Nullified](#nullified)      |
+| [Portalmaker](#portalmaker)       | [Recruiter](#recruiter)   | [Monster](#monster)             | [Fragile](#fragile)          |
+| [Retributionist](#retributionist) | [Revenant](#revenant)     | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
+| [Sentinel](#sentinel)             | [Silencer](#silencer)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
+| [Telecom](#telecom)               | [Summoner](#summoner)     | [Thief](#thief)                 | [Misvote](#misvote)          |
+| [Workhorse](#workhorse)           |                           | [Watcher](#watcher)             | [Nullified](#nullified)      |
 |                           |                                   |                                 | [Ruthless](#ruthless)        |
 |                           |                                   |                                 | [Shuffle](#shuffle)          |
 |                           |                                   |                                 | [Skilled](#skilled)          |
@@ -550,6 +550,25 @@ Innocent wins.
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Monster.png" />Monster
+
+#### **Neutral Killing**
+
+Eat nearby players to trap them. If you make it to the next meeting, everyone
+you've eaten is killed for real. If you die first, they're released instead.
+
+#### Game Options
+
+| Name                                 | Description                                                                 | Type   | Default |
+| ------------------------------------ | --------------------------------------------------------------------------- | ------ | ------- |
+| Devour Cooldown                      | The cooldown on the Devour ability                                          | Time   | 20s     |
+| Devour Cooldown Increase Per Victim  | Extra cooldown added for each player currently in the stomach               | Time   | 5s      |
+| Max Num of Players in Stomach        | How many players the Monster can hold at once (∞ = unlimited)               | Number | ∞       |
+| Devour Animation Visible To Everyone | Whether everyone sees the devour animation instead of only Monster & victim | Toggle | False   |
+| Monster Can Vent                     | Whether the Monster can use vents                                           | Toggle | False   |
+
+---
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Opportunist.png" />Opportunist
 
 #### **Neutral Evil**
@@ -564,7 +583,7 @@ on that target during the meeting counts toward their win goal. Use the Wildcard
 | ----------------------------- | ------------------------------------------------------------- | ---------- | ------- |
 | Required Number of Votes      | How many collected votes the Opportunist needs to win         | Number     | 15      |
 | Max Votes Collected Per Meeting | Cap on how many votes the Opportunist can collect in a single meeting | Number | 5      |
-| Opportunist can use Wildcard  | Adds a one-time Wildcard meeting button that allow Skip votes to count towards your tally once | Toggle | False |
+| Opportunist can use Wildcard  | Adds a one-time Wildcard meeting button that auto-targets the eventual majority vote | Toggle | False |
 
 ---
 
