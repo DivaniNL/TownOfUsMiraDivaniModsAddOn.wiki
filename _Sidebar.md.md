@@ -30,6 +30,7 @@
   * [Duelist](Home#duelist)
   * [Frag](Home#frag)
   * [Innocent](Home#innocent)
+  * [Monster](Home#monster)
   * [Opportunist](Home#opportunist)
   * [Plague Doctor](Home#plague-doctor)
   * [Thief](Home#thief)
