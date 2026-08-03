@@ -637,7 +637,7 @@ interacts with Town of Us and Divani Mods modifiers.
 
 | Name                  | Description                                                   | Type       | Default |
 | --------------------- | ------------------------------------------------------------- | ---------- | ------- |
-| Max Stolen Modifiers               | How many modifiers the Thief can hold at once                 | Number     | 2       |
+| Max Stolen Modifiers               | How many modifiers the Thief can hold at once                 | Number     | 5       |
 | Kill Cooldown                      | The cooldown on the Kill ability                              | Time       | 25s     |
 | Pickpocket Cooldown                | The cooldown on the Pickpocket ability                        | Time       | 25s     |
 | Pickpocket Duration                | The channel time needed to complete a Pickpocket              | Time       | 3s      |
