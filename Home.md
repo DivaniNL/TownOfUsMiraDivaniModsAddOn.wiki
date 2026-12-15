@@ -5,16 +5,16 @@
 
 | **Crewmate Roles**                | **Impostor Roles**        | **Neutral Roles**               | **Modifiers**                |
 | --------------------------------- | ------------------------- | ------------------------------- | ---------------------------- |
-| [Clockstopper](#clockstopper)     | [Councillor](#councillor) | [Cupid](#cupid)                 | [Armored](#armored)          |
+| [Clockstopper](#clockstopper)     | [Bookie](#bookie) | [Cupid](#cupid)                 | [Armored](#armored)          |
 | [Domesmith](#domesmith)           | [Cunctator](#cunctator)   | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
-| [Locator](#locator)               | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Betrayer](#betrayer)        |
+| [Decryptor](#decryptor)               | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Betrayer](#betrayer)        |
 | [Mage](#mage)                     | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Blindspot](#blindspot)      |
-| [Mole](#mole)                     | [Obfuscator](#obfuscator) | [Innocent](#innocent)           | [Bloody](#bloody)            |
+| [Mole](#mole)                     | [Disruptor](#disruptor) | [Innocent](#innocent)           | [Bloody](#bloody)            |
 | [Portalmaker](#portalmaker)       | [Recruiter](#recruiter)   | [Monster](#monster)             | [Fragile](#fragile)          |
 | [Retributionist](#retributionist) | [Revenant](#revenant)     | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
-| [Sentinel](#sentinel)             | [Silencer](#silencer)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
+| [Sentinel](#sentinel)             | [Deathnote](#deathnote)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
 | [Telecom](#telecom)               | [Summoner](#summoner)     | [Thief](#thief)                 | [Misvote](#misvote)          |
-| [Workhorse](#workhorse)           |                           | [Watcher](#watcher)             | [Nullified](#nullified)      |
+| [Workhorse](#workhorse)           |  [Ritualist](#ritualist)    | [Watcher](#watcher)             | [Nullified](#nullified)      |
 |                           |                                   |                                 | [Ruthless](#ruthless)        |
 |                           |                                   |                                 | [Shuffle](#shuffle)          |
 |                           |                                   |                                 | [Skilled](#skilled)          |
