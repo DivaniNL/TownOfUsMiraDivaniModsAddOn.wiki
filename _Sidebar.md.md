@@ -3,9 +3,12 @@
 
 * **[Crewmate](Home#crewmate-roles)**
   * [Clockstopper](Home#clockstopper)
+  * [Chameleon](Home#chameleon)
+  * [Decryptor](Home#decryptor)
   * [Domesmith](Home#domesmith)
-  * [Locator](Home#locator)
+  * [Inspector](Home#inspector)
   * [Mage](Home#mage)
+  * [Mentor](Home#mentor)
   * [Mole](Home#mole)
   * [Portalmaker](Home#portalmaker)
   * [Retributionist](Home#retributionist)
@@ -14,19 +17,19 @@
   * [Workhorse](Home#workhorse)
 
 * **[Impostor](Home#impostor-roles)**
-  * [Councillor](Home#councillor)
+  * [Bookie](Home#bookie)
   * [Cunctator](Home#cunctator)
   * [Deadlock](Home#deadlock)
+  * [Deathnote](Home#deathnote)
+  * [Disruptor](Home#disruptor)
   * [Mosquito](Home#mosquito)
-  * [Obfuscator](Home#obfuscator)
   * [Recruiter](Home#recruiter)
   * [Revenant](Home#revenant)
-  * [Silencer](Home#silencer)
+  * [Ritualist](Home#ritualist)
   * [Summoner](Home#summoner)
 
 * **[Neutral](Home#neutral-roles)**
   * [Cupid](Home#cupid)
-  * [Demolitionist](Home#demolitionist)
   * [Duelist](Home#duelist)
   * [Frag](Home#frag)
   * [Innocent](Home#innocent)
