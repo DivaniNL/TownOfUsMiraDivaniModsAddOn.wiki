@@ -3,26 +3,26 @@
 
 ## Contents
 
-| **Crewmate Roles**                | **Impostor Roles**        | **Neutral Roles**               | **Modifiers**                |
-| --------------------------------- | ------------------------- | ------------------------------- | ---------------------------- |
-| [Clockstopper](#clockstopper)     | [Bookie](#bookie) | [Cupid](#cupid)                 | [Armored](#armored)          |
-| [Domesmith](#domesmith)           | [Cunctator](#cunctator)   | [Demolitionist](#demolitionist) | [Bear Trap](#bear-trap)      |
-| [Decryptor](#decryptor)               | [Deadlock](#deadlock)     | [Duelist](#duelist)             | [Betrayer](#betrayer)        |
-| [Mage](#mage)                     | [Mosquito](#mosquito)     | [Frag](#frag)                   | [Blindspot](#blindspot)      |
-| [Mole](#mole)                     | [Disruptor](#disruptor) | [Innocent](#innocent)           | [Bloody](#bloody)            |
-| [Portalmaker](#portalmaker)       | [Recruiter](#recruiter)   | [Monster](#monster)             | [Fragile](#fragile)          |
-| [Retributionist](#retributionist) | [Revenant](#revenant)     | [Opportunist](#opportunist)     | [Incompetent](#incompetent)  |
-| [Sentinel](#sentinel)             | [Deathnote](#deathnote)     | [Plague Doctor](#plague-doctor) | [Memento](#memento)          |
-| [Telecom](#telecom)               | [Summoner](#summoner)     | [Thief](#thief)                 | [Misvote](#misvote)          |
-| [Workhorse](#workhorse)           |  [Ritualist](#ritualist)    | [Watcher](#watcher)             | [Nullified](#nullified)      |
-|                           |                                   |                                 | [Ruthless](#ruthless)        |
-|                           |                                   |                                 | [Shuffle](#shuffle)          |
-|                           |                                   |                                 | [Skilled](#skilled)          |
-|                           |                                   |                                 | [Sniper](#sniper)            |
-|                           |                                   |                                 | [Sprout](#sprout)            |
-|                           |                                   |                                 | [Strong](#strong)            |
-|                           |                                   |                                 | [Tactical Insertion](#tactical-insertion) |
-|                           |                                   |                                 | [UAV](#uav)                  |
+| **Crewmate Roles** | **Impostor Roles** | **Neutral Roles** | **Modifiers** |
+| ------------------ | ------------------ | ----------------- | ------------ |
+| [Clockstopper](#clockstopper) | [Bookie](#bookie) | [Cupid](#cupid) | [Armored](#armored) |
+| [Chameleon](#chameleon) | [Cunctator](#cunctator) | [Duelist](#duelist) | [Bear Trap](#bear-trap) |
+| [Decryptor](#decryptor) | [Deadlock](#deadlock) | [Frag](#frag) | [Betrayer](#betrayer) |
+| [Domesmith](#domesmith) | [Deathnote](#deathnote) | [Innocent](#innocent) | [Blindspot](#blindspot) |
+| [Inspector](#inspector) | [Disruptor](#disruptor) | [Monster](#monster) | [Bloody](#bloody) |
+| [Mage](#mage) | [Mosquito](#mosquito) | [Opportunist](#opportunist) | [Fragile](#fragile) |
+| [Mentor](#mentor) | [Recruiter](#recruiter) | [Plague Doctor](#plague-doctor) | [Incompetent](#incompetent) |
+| [Mole](#mole) | [Revenant](#revenant) | [Thief](#thief) | [Memento](#memento) |
+| [Portalmaker](#portalmaker) | [Ritualist](#ritualist) | [Watcher](#watcher) | [Misvote](#misvote) |
+| [Retributionist](#retributionist) | [Summoner](#summoner) |  | [Nullified](#nullified) |
+| [Sentinel](#sentinel) |  |  | [Ruthless](#ruthless) |
+| [Telecom](#telecom) |  |  | [Shuffle](#shuffle) |
+| [Workhorse](#workhorse) |  |  | [Skilled](#skilled) |
+|  |  |  | [Sniper](#sniper) |
+|  |  |  | [Sprout](#sprout) |
+|  |  |  | [Strong](#strong) |
+|  |  |  | [Tactical Insertion](#tactical-insertion) |
+|  |  |  | [UAV](#uav) |
 
 ---
 
@@ -46,6 +46,49 @@ Impostors and a configured set of Neutral roles.
 | Resets Neutral Evil Cooldowns     | Whether the reset also affects Neutral Evil roles               | Toggle | True    |
 | Resets Neutral Killing Cooldowns  | Whether the reset also affects Neutral Killing roles            | Toggle | True    |
 | Resets Neutral Outlier Cooldowns  | Whether the reset also affects Neutral Outlier roles           | Toggle | True    |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Chameleon.png" />Chameleon
+
+#### **Crewmate Investigative**
+
+Blend in with the shadows. Use **Camouflage** to become invisible, gain a speed
+boost, and optionally use vents. Each camouflage has a configured duration,
+cooldown, and maximum use count.
+
+#### Game Options
+
+| Name | Description | Type | Default |
+| ---- | ----------- | ---- | ------- |
+| Max Camouflage Uses | How many camouflages the Chameleon can use | Number | 10 |
+| Camouflage Cooldown | Cooldown after activating Camouflage | Time | 20s |
+| Camouflage Duration | How long Camouflage lasts | Time | 15s |
+| Camouflage Speed Boost | Movement multiplier while camouflaged | Multiplier | 1.25x |
+| Can Vent While Camouflaged | Whether the Chameleon can use vents while camouflaged | Toggle | True |
+| Get More Camouflages From Tasks | Whether completing tasks grants additional camouflage uses | Toggle | True |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Decryptor.png" />Decryptor
+
+#### **Crewmate Investigative**
+
+Complete tasks to reveal letters from every player's original role name. Use
+the revealed characters to decrypt the role codes. If enough letters are
+revealed, the Decryptor can also alert configured evil teams. The Decryptor
+tracks roles from the start of the game, not later role changes.
+
+#### Game Options
+
+| Name | Description | Type | Default |
+| ---- | ----------- | ---- | ------- |
+| Number Of Tasks For Letter Reveal | Tasks required to reveal another letter | Number | 1 |
+| Alert Impostors Of Decryptor | Whether Impostors learn the Decryptor is present after enough letters are revealed | Toggle | True |
+| Alert Neutrals Of Decryptor | Whether Neutrals learn the Decryptor is present after enough letters are revealed | Toggle | True |
+| Number Of Letters Revealed For Evil Alert | Letters revealed before an evil alert triggers | Number | 3 |
+| Extra Short Tasks | Extra short tasks added for the Decryptor | Number | 3 |
+| Extra Long Tasks | Extra long tasks added for the Decryptor | Number | 2 |
 
 ---
 
@@ -76,21 +119,24 @@ all Crewmates, or everyone).
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Locator.png" />Locator
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Inspector.png" />Inspector
 
-#### **Crewmate Support**
+#### **Crewmate Investigative**
 
-Mark players to give them the Noisemaker Modifier until the next meeting.
+Inspect players during meetings to check whether they have a specific role.
+Successful inspections can be published for everyone to see. With an alliance
+modifier, the Inspector can also forge a role to publish a false identity.
 
 #### Game Options
 
-| Name                                | Description                                                       | Type   | Default |
-| ----------------------------------- | ----------------------------------------------------------------- | ------ | ------- |
-| Mark Uses                           | How many marks the Locator starts with                            | Number | 5       |
-| Marks Per Round                     | How many marks the Locator can place per round                    | Number | 1       |
-| Earn More Uses After Tasks          | Whether finishing tasks grants extra mark uses                    | Toggle | False   |
-| Tasks Required For Additional Use   | Tasks needed to earn an extra mark use (shown when Earn More Uses is on) | Number | 3 |
-| Target Knows About Being Marked     | Whether a marked player is told they were marked                  | Toggle | False   |
+| Name | Description | Type | Default |
+| ---- | ----------- | ---- | ------- |
+| Inspect Uses Per Meeting | How many role checks the Inspector can make each meeting | Number | 3 |
+| Can Inspect Same Person Again In Same Round | Whether the same player may be inspected more than once in a meeting | Toggle | False |
+| Can Inspect Same Role Again In Same Round | Whether the same role may be checked more than once in a meeting | Toggle | False |
+| Max Publish Uses | How many successful inspections the Inspector can publish | Number | 2 |
+| Inspectable Roles | Which roles the Inspector can select: Crewmate, non-Crew, or all roles | Mode | All Roles |
+| Delay Publishes To Next Meeting Start | Whether publishes appear at the next meeting instead of immediately | Toggle | False |
 
 ---
 
@@ -127,6 +173,32 @@ Impostors.
 | Neutral Benign Sees Illusioned    | Whether Neutral Benign roles can still see an illusioned player        | Toggle                                | True          |
 
 ---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Mentor.png" />Mentor
+
+#### **Crewmate Power**
+
+Teach a Crewmate another role for one round. In a meeting, choose a target and
+a role to teach. Failed lessons are ignored or reported depending on the
+options, and an evil target can be notified of the attempt. Taught roles expire
+after the next round.
+
+#### Game Options
+
+| Name | Description | Type | Default |
+| ---- | ----------- | ---- | ------- |
+| Can Teach To Be Crewmate Killing | Whether lessons may grant a Crewmate Killing role | Toggle | False |
+| Can Teach To Be Crewmate Power | Whether lessons may grant a Crewmate Power role | Toggle | False |
+| Can Teach To Be Crewmate Investigative | Whether lessons may grant a Crewmate Investigative role | Toggle | False |
+| Target Is Notified On Failed Attempt | Whether a target is told the lesson failed | Toggle | False |
+| Notify Target Of Attempted Role | Whether the target learns the role they were supposed to receive | Toggle | True |
+| Can Teach In First Meeting | Whether the Mentor can teach during the first meeting | Toggle | True |
+| Tasks Needed To Teach Again | Tasks required before the Mentor can teach again | Number | 0 |
+| Can Teach The Same Player More Than Once | Whether the same student may receive multiple lessons | Toggle | True |
+| Rounds Needed To Teach Again | Rounds of Insomnia required before teaching again | Number | 1 |
+
+---
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Mole.png" />Mole
 
 #### **Crewmate Support**
@@ -256,19 +328,28 @@ A Crewmate that gets a set number of extra tasks after they completed their orig
 
 ## Impostor Roles
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Councillor.png" />Councillor
+### Bookie
 
 #### **Impostor Support**
 
-The Councillor is an Impostor who turns kills into votes. Each kill grants
-**extra votes in the next meeting**, letting the Councillor swing or force an
-ejection. The bonus votes apply only to the meeting after the kill.
+Gamble for a random positive or negative effect until the next meeting. The
+**Roll** wheel lasts until a meeting and can grant extra vision, cooldown
+changes, hallucinations, shuffled names, random abilities, and other temporary
+effects. All effects are client-sided.
 
 #### Game Options
 
-| Name                                                | Description                                                                       | Type   | Default |
-| --------------------------------------------------- | --------------------------------------------------------------------------------- | ------ | ------- |
-| Gain the extra Votes from killing Knights and Mayors | Whether killing a player who has bonus votes (Knight, Mayor) grants those votes too | Toggle | False   |
+| Name | Description | Type | Default |
+| ---- | ----------- | ---- | ------- |
+| Roll Cooldown | Cooldown between Bookie rolls | Time | 30s |
+| Starting Uses | Rolls the Bookie starts with | Number | 1 |
+| Kills Per Extra Use | Kills required to earn another roll | Number | 3 |
+| Maximum Spins Per Round | Maximum wheel spins in one round | Number | 2 |
+| How many Positive Effects you spin with | Number of positive outcomes in the wheel | Number | 5 |
+| How many Negative Effects you spin with | Number of negative outcomes in the wheel | Number | 7 |
+| How many rounds Positive Effects last | Duration of positive outcomes | Number | 1 |
+| How many rounds Negative Effects last | Duration of negative outcomes | Number | 1 |
+| Enable Light Headedness Effect | Whether the screen-shake effect can be rolled | Toggle | True |
 
 ---
 
@@ -289,6 +370,26 @@ body can be found or reported.
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Deathnote.png" />Deathnote
+
+#### **Impostor Killing**
+
+Use **Note** on a player to add their name to the Deathnote. When the
+Deathnote's holder dies, all still-noted players die too. Notes can be limited
+by charges and duration, and can optionally be revealed after death.
+
+#### Game Options
+
+| Name | Description | Type | Default |
+| ---- | ----------- | ---- | ------- |
+| Note Cooldown | Cooldown between Note uses | Time | 15s |
+| Note Duration | How long notes remain active (0 = permanent) | Time | 0s |
+| Max Notes | Maximum players that can be noted | Number | 3 |
+| Reveal Notes On Death | Whether living players see who was noted when the holder dies | Toggle | True |
+| Suicide Trigger Notes | Whether suicide also triggers the Deathnote | Toggle | False |
+
+---
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Deadlock.png" />Deadlock
 
 #### **Impostor Support**
@@ -306,6 +407,24 @@ killing.
 | Lockdown Cooldown | The cooldown between lockdowns                      | Time   | 45s     |
 | Initial Charges   | How many lockdown charges the Deadlock starts with  | Number | 1       |
 | Charges Per Kill  | Bonus lockdown charges granted per successful kill  | Number | 1       |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Disruptor.png" />Disruptor
+
+#### **Impostor Power**
+
+A Disruptor calls random sabotages after kills. Sabotages can stack, and the
+Disruptor's kill cooldown is faster while a sabotage is active. Configure
+normal sabotage use and whether cooldowns are boosted during a disruption.
+
+#### Game Options
+
+| Name | Description | Type | Default |
+| ---- | ----------- | ---- | ------- |
+| Can Vent | Whether the Disruptor can use vents | Toggle | True |
+| Can Sabotage Normally | Always, never, or only while the Disruptor is the last Impostor | Mode | When Solo |
+| KCD Speed Multiplier During Sabotage | Kill cooldown multiplier while sabotage is active | Multiplier | 2.00x |
 
 ---
 
@@ -332,42 +451,29 @@ mosquito home directly onto the chosen target.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Obfuscator.png" />Obfuscator
-
-#### **Impostor Power**
-
-The Obfuscator is an Impostor who can **swap votes between two Unsuspecting
-Crewmates** during meetings. Tap the toggle on two nameplates to mark the swap
-pair; when voting ends, their votes are exchanged. The ability is charge-based
-(starts with a configurable number of charges and can earn more per kill), and
-it always resolves **after** a regular Swapper.
-
-#### Game Options
-
-| Name                  | Description                                              | Type       | Default |
-| --------------------- | ------------------------------------------------------- | ---------- | ------- |
-| Initial Charges       | How many swap charges the Obfuscator starts with        | Number     | 1       |
-| Kills Per Extra Charge | Kills needed to earn each additional swap charge (0 = Off) | Number  | 2       |
-
----
-
 ### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Recruiter.png" />Recruiter
 
 #### **Impostor Power**
 
-The Recruiter is an Impostor who may **convert one non-Impostor** during the **first meeting only**.
-On each nameplate, tap the crewmate / impostor toggle to mark your recruit; your choice appears as the red Impostor icon, and only one player can be selected at a time.
-When that meeting ends, they become a **vanilla Impostor** (and optionally gain Impostor Assassin behaviour if you enable it in options).
-You cannot recruit yourself, other Impostors, dead or disconnected players, or anyone **Jailed**.
-The Recruiter takes up one of the Impostor role slots.
+The Recruiter is an Impostor who can recruit a non-Impostor during a meeting.
+The target becomes a **Recruit** and joins the Impostors. The Recruit can use
+**Change Role** to choose one of three random Impostor roles. The Recruiter can
+optionally change their own role after a successful recruitment.
 
 #### Game Options
 
 | Name                             | Description                                                                 | Type   | Default |
 | -------------------------------- | --------------------------------------------------------------------------- | ------ | ------- |
-| Recruited Impostor Becomes Assassin | If on, the recruit also receives Impostor Assassin (Amnesiac-style); if off, they stay a plain vanilla Impostor | Toggle | True |
-| Recruit Can't Pick Existing Impostor Roles | Whether roles already in play are removed from the Recruit's pick list | Toggle | True |
-| Recruit Must Be Guessed As | Which role the Recruit can be guessed as | Mode (Recruit / New Role / Recruit or New Role) | New Role |
+| Recruited Impostor Becomes Assassin | Whether the recruited player also receives Impostor Assassin behaviour | Toggle | True |
+| Recruiter Can Choose A New Role After Recruiting | Whether the Recruiter can change role after recruiting | Toggle | True |
+| Role Change Can't Pick Existing Impostor Roles | Whether role choices are limited to roles not already in play | Toggle | True |
+| Changed Role Must Be Guessed As | Whether the chosen role is guessed as the original role, new role, or either | Mode | Original Role |
+
+#### **Recruit**
+
+The Recruit is the player converted by a Recruiter. It has no random
+assignment entry and only appears through recruitment. Use **Change Role** to
+choose one of three available Impostor roles.
 
 ---
 
@@ -386,22 +492,24 @@ play via the Summoner.
 
 ---
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Silencer.png" />Silencer
+### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Ritualist.png" />Ritualist
 
 #### **Impostor Killing**
 
-The Silencer is an Impostor whose kills shorten meeting voting time for the
-rest of the game. Each kill cuts more seconds from every future meeting, down
-to the configured minimum voting time. If enabled, Silencer's timer cuts stop
-after the Silencer dies, so the next meeting uses the normal game voting time.
+Perform a ritual and guess a player's role. A correct guess marks the player
+for elimination; an incorrect guess raises the next ritual cooldown. Correctly
+guessed players can be eliminated during a round or at the next meeting,
+depending on the selected mode.
 
 #### Game Options
 
-| Name                 | Description                                             | Type       | Default |
-| -------------------- | ------------------------------------------------------- | ---------- | ------- |
-| Seconds Cut Per Kill | How many seconds each kill removes from voting time     | Time       | 15s     |
-| Minimum Voting Time  | The lowest voting time Silencer kills can reduce to     | Time       | 10s     |
-| Normal Voting Time When Dead | Whether meetings return to normal voting time after Silencer dies | Toggle | True |
+| Name | Description | Type | Default |
+| ---- | ----------- | ---- | ------- |
+| Maximum Eliminations | Maximum correctly guessed players that can be marked | Number | 3 |
+| Ritual Cooldown | Cooldown between rituals | Time | 25s |
+| Cooldown Increase Per Incorrect Ritual | Extra cooldown added after a failed guess | Time | 15s |
+| When To Eliminate Correctly Guessed Players | Eliminate immediately or during meetings | Mode | Immediately |
+| Can Guess Crewmate Investigative Roles | Whether Crewmate Investigative roles can be guessed | Toggle | True |
 
 ---
 
@@ -455,36 +563,6 @@ Cupid will change into a configured role or die after a lover's death.
 | Cupid Knows Lovers' Roles         | Whether Cupid sees the lovers' roles                                                         | Toggle                                                                     | True             |
 | Protect Lovers Separately         | Whether each lover can be Bestowed individually instead of both at once                      | Toggle                                                                     | False            |
 | Cupid is revived on Lovers Revive | When **When A Lover Dies** is set to **Dies** and both lovers are revived together (requires "Both Lovers Die And Revive Together"), Cupid is revived too | Toggle | False |
-
----
-
-### <img width="2.5%" src="https://raw.githubusercontent.com/DivaniNL/TownOfUsMiraDivaniModsAddOn/main/Resources/Icons/Demolitionist.png" />Demolitionist
-
-#### **Neutral Evil**
-
-The Demolitionist is a Neutral role that wins by planting sabotages. Plant a
-bomb at **admin**, **security**, **vitals**, or **door log**; after a short
-delay it sabotages that console. If the crew **defuses** it in time the plant
-fails, otherwise it counts toward your win goal. Win by completing the
-required number of sabotages.
-
-The plant/defuse interaction comes in two styles (**Numpad** or **Timed**), and
-the sabotage countdown length is configurable per map.
-
-#### Game Options
-
-| Name                              | Description                                                        | Type       | Default |
-| --------------------------------- | ------------------------------------------------------------------ | ---------- | ------- |
-| Successful Sabotages To Win       | How many sabotages must succeed for the Demolitionist to win       | Number     | 2       |
-| Plant Cooldown                    | The cooldown on the Plant ability                                  | Time       | 30s     |
-| Plant To Sabotage Delay           | Delay between planting and the sabotage triggering                 | Time       | 3s      |
-| Sabotage Duration (per map)       | How long the crew has to defuse                                    | Time        | per map |
-| Sabotage Style                    | Plant/defuse interaction style                                     | Numpad / Timed | Numpad |
-| Plant Time                        | Channel time to plant (Timed style only)                           | Time       | 5s      |
-| Defuse Time                       | Channel time to defuse (Timed style only)                          | Time       | 5s      |
-| Demolitionist Can Vent            | Whether the Demolitionist can use vents                            | Toggle     | False   |
-| Disable Exploded Utility For Game | A sabotaged console stays disabled for the rest of the game        | Toggle     | True    |
-| Explosion Kills Active Defusers   | Players defusing when the bomb explodes are killed                 | Toggle     | False   |
 
 ---
 
